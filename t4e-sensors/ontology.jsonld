@@ -1,0 +1,852 @@
+[ {
+  "@id" : "_:genid1",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Person"
+  } ],
+  "https://schema.org/email" : [ {
+    "@id" : "mailto:philipp.hagedorn-n6v@rub.de"
+  } ],
+  "https://schema.org/identifier" : [ {
+    "@id" : "https://orcid.org/0000-0002-6249-243X"
+  } ],
+  "https://schema.org/memberOf" : [ {
+    "@id" : "https://www.ruhr-uni-bochum.de/"
+  } ],
+  "https://schema.org/name" : [ {
+    "@value" : "Philipp Hagedorn"
+  } ],
+  "https://schema.org/url" : [ {
+    "@id" : "https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de"
+  } ]
+}, {
+  "@id" : "_:genid12",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Invalid"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Missing"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Suspect"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Unchecked"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Valid"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid18",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid2",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Person"
+  } ],
+  "https://schema.org/email" : [ {
+    "@id" : "mailto:abdulaziz.baghdadi@rub.de"
+  } ],
+  "https://schema.org/identifier" : [ {
+    "@id" : "https://orcid.org/0009-0004-9993-8265"
+  } ],
+  "https://schema.org/memberOf" : [ {
+    "@id" : "https://www.ruhr-uni-bochum.de/"
+  } ],
+  "https://schema.org/name" : [ {
+    "@value" : "Abdulaziz Baghdadi"
+  } ],
+  "https://schema.org/url" : [ {
+    "@id" : "https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de"
+  } ]
+}, {
+  "@id" : "_:genid24",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Aggregation"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Calculation"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CarryForward"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Interpolation"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid3",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Person"
+  } ],
+  "https://schema.org/email" : [ {
+    "@id" : "mailto:zuzan.azad@rub.de"
+  } ],
+  "https://schema.org/memberOf" : [ {
+    "@id" : "https://www.ruhr-uni-bochum.de/"
+  } ],
+  "https://schema.org/name" : [ {
+    "@value" : "Zuzan Azad"
+  } ],
+  "https://schema.org/url" : [ {
+    "@id" : "https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid36",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Invalid"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Missing"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Suspect"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Unchecked"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Valid"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid4",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Person"
+  } ],
+  "https://schema.org/memberOf" : [ {
+    "@id" : "https://www.ruhr-uni-bochum.de/"
+  } ],
+  "https://schema.org/name" : [ {
+    "@value" : "Götz Vollmann"
+  } ],
+  "https://schema.org/url" : [ {
+    "@id" : "https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de"
+  } ]
+}, {
+  "@id" : "_:genid5",
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Person"
+  } ],
+  "https://schema.org/email" : [ {
+    "@id" : "mailto:koenig@inf.bi.rub.de"
+  } ],
+  "https://schema.org/identifier" : [ {
+    "@id" : "https://orcid.org/0000-0002-2729-7743"
+  } ],
+  "https://schema.org/memberOf" : [ {
+    "@id" : "https://www.ruhr-uni-bochum.de/"
+  } ],
+  "https://schema.org/name" : [ {
+    "@value" : "Markus König"
+  } ],
+  "https://schema.org/url" : [ {
+    "@id" : "https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de"
+  } ]
+}, {
+  "@id" : "_:genid6",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Aggregation"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Calculation"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CarryForward"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement"
+    }, {
+      "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Interpolation"
+    } ]
+  } ]
+}, {
+  "@id" : "http://purl.org/dc/terms/language",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/source",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://qudt.org/schema/qudt/QuantityKind",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://qudt.org/schema/qudt/Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/ActiveEnergy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/Concentration",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/Luminance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/Time",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/quantitykind/Velocity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/CD-PER-M2",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/DEG_C",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/HR",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/KiloW-HR",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/M-PER-SEC",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://qudt.org/vocab/unit/PPM",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#notation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/Organization",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "https://schema.org/Person",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "https://schema.org/email",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/identifier",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/memberOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/url",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Aggregation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Aggregiert"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Calculation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Berechnet"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CarryForward",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Weitergetragen"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Kumulierter Zählerstand"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "DataChannel"
+  }, {
+    "@language" : "de",
+    "@value" : "Messdatenkanal"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Direkt gemessen"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Momentane Rate"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Momentaner Zustandswert"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Interpolation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Interpoliert"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Intervallmittelwert"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Intervallsumme"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Invalid",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Ungültig"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "MeasurementPoint"
+  }, {
+    "@language" : "de",
+    "@value" : "Messstelle"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Missing",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Fehlend"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ProcessingMethod"
+  }, {
+    "@language" : "de",
+    "@value" : "Verarbeitungsmethode"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid6"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "QualityStatus"
+  }, {
+    "@language" : "de",
+    "@value" : "Qualitätsstatus"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid12"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Suspect",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Zweifelhaft"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Unchecked",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Ungeprüft"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/Valid",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Gültig"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "ValueSemantics"
+  }, {
+    "@language" : "de",
+    "@value" : "Wertsemantik"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid18"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/channelQuantity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Messgröße des Kanals"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/ObservableProperty"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/channelUnit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Einheit des Kanals"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://qudt.org/schema/qudt/Unit"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasChannel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "hat Datenkanal"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/Sensor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "hat Messstelle"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/Observation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Verarbeitungsmethode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/Observation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Qualitätsstatus"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/ObservableProperty"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Größengattung"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://qudt.org/schema/qudt/QuantityKind"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Wertsemantik"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/observationChannel",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/Observation"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Beobachtungskanal"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-co",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "CO-Konzentration"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "CO-Konzentration"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Concentration"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/PPM"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Einspeisung (Gesamtzaehler)"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Einspeisung (Gesamtzaehler)"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/ActiveEnergy"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/KiloW-HR"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-l20",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "L20 Aussenleuchtdichte"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "L20 Aussenleuchtdichte"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Luminance"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/CD-PER-M2"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Laengsstroemung"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Laengsstroemung"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Velocity"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/M-PER-SEC"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-lfe",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Lfe Einsichtsstrecke"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Lfe Einsichtsstrecke"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Luminance"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/CD-PER-M2"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-lfi",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Lfi Innenstrecke"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Lfi Innenstrecke"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Luminance"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/CD-PER-M2"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "PV-Ertrag"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "PV-Ertrag"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/ActiveEnergy"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/KiloW-HR"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Strahlventilator Betriebsstunden"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Strahlventilator Betriebsstunden"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/Time"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/HR"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-temperatur",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Temperatur"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Temperatur"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/DEG_C"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Truebsicht"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Truebsicht"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual", "http://www.w3.org/ns/sosa/ObservableProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Wirkarbeit"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#notation" : [ {
+    "@value" : "Wirkarbeit"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" : [ {
+    "@id" : "http://qudt.org/vocab/quantitykind/ActiveEnergy"
+  } ],
+  "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" : [ {
+    "@id" : "http://qudt.org/vocab/unit/KiloW-HR"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/ns/sosa/ObservableProperty"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "de",
+    "@value" : "Referenzeinheit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://qudt.org/schema/qudt/Unit"
+  } ]
+}, {
+  "@id" : "https://twin4energy.example.org/ns/t4e-sensors/sensor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
+  "http://purl.org/dc/terms/contributor" : [ {
+    "@id" : "_:genid1"
+  }, {
+    "@id" : "_:genid2"
+  }, {
+    "@id" : "_:genid3"
+  }, {
+    "@id" : "_:genid4"
+  } ],
+  "http://purl.org/dc/terms/created" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#date",
+    "@value" : "2026-12-04"
+  } ],
+  "http://purl.org/dc/terms/creator" : [ {
+    "@id" : "_:genid5"
+  } ],
+  "http://purl.org/dc/terms/language" : [ {
+    "@id" : "http://id.loc.gov/vocabulary/iso639-1/de"
+  }, {
+    "@id" : "http://id.loc.gov/vocabulary/iso639-1/en"
+  } ],
+  "http://purl.org/dc/terms/license" : [ {
+    "@id" : "https://creativecommons.org/licenses/by/4.0/"
+  } ],
+  "http://purl.org/dc/terms/source" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#anyURI",
+    "@value" : "https://github.com/RUB-Informatik-im-Bauwesen/twin4energy"
+  } ],
+  "http://purl.org/dc/terms/title" : [ {
+    "@language" : "en",
+    "@value" : "TWIN4Energy Sensor Data Ontology"
+  }, {
+    "@language" : "de",
+    "@value" : "TWIN4Energy-Sensordatenontologie"
+  } ],
+  "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
+    "@value" : "t4e-sensors"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "de",
+    "@value" : "Die Ontologie beschreibt, welche Größen im Tunnelbetrieb erfasst werden, woher die Messwerte stammen und wie sie zu interpretieren sind."
+  }, {
+    "@language" : "en",
+    "@value" : "The ontology describes which quantities are measured during tunnel operation, where the measurements come from, and how the resulting values should be interpreted."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "TWIN4Energy Sensor Data Ontology"
+  }, {
+    "@language" : "de",
+    "@value" : "TWIN4Energy-Sensordatenontologie"
+  } ],
+  "http://www.w3.org/2002/07/owl#imports" : [ {
+    "@id" : "http://qudt.org/2.1/schema/qudt"
+  }, {
+    "@id" : "http://www.w3.org/2006/time"
+  }, {
+    "@id" : "http://www.w3.org/ns/prov-o"
+  }, {
+    "@id" : "http://www.w3.org/ns/sosa/"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionIRI" : [ {
+    "@id" : "https://twin4energy.example.org/ns/t4e-sensors/"
+  } ],
+  "http://www.w3.org/2002/07/owl#versionInfo" : [ {
+    "@value" : "1.0.0"
+  } ]
+}, {
+  "@id" : "https://www.ruhr-uni-bochum.de/",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://schema.org/Organization"
+  } ],
+  "https://schema.org/name" : [ {
+    "@language" : "en",
+    "@value" : "Ruhr University Bochum"
+  }, {
+    "@language" : "de",
+    "@value" : "Ruhr-Universität Bochum"
+  } ]
+} ]

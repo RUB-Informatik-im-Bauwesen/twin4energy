@@ -1,0 +1,529 @@
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#versionIRI> <https://twin4energy.example.org/ns/t4e-sensors/> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#imports> <http://qudt.org/2.1/schema/qudt> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/2006/time> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/prov-o> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#imports> <http://www.w3.org/ns/sosa/> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/contributor> _:genid1 .
+_:genid1 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de> .
+_:genid1 <https://schema.org/name> "Philipp Hagedorn" .
+_:genid1 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid1 <https://schema.org/identifier> <https://orcid.org/0000-0002-6249-243X> .
+_:genid1 <https://schema.org/email> <mailto:philipp.hagedorn-n6v@rub.de> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://schema.org/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/contributor> _:genid2 .
+_:genid2 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de> .
+_:genid2 <https://schema.org/name> "Abdulaziz Baghdadi" .
+_:genid2 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid2 <https://schema.org/identifier> <https://orcid.org/0009-0004-9993-8265> .
+_:genid2 <https://schema.org/email> <mailto:abdulaziz.baghdadi@rub.de> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/contributor> _:genid3 .
+_:genid3 <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de> .
+_:genid3 <https://schema.org/name> "Zuzan Azad" .
+_:genid3 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid3 <https://schema.org/email> <mailto:zuzan.azad@rub.de> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/contributor> _:genid4 .
+_:genid4 <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de> .
+_:genid4 <https://schema.org/name> "Götz Vollmann" .
+_:genid4 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/created> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/creator> _:genid5 .
+_:genid5 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de> .
+_:genid5 <https://schema.org/name> "Markus König" .
+_:genid5 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid5 <https://schema.org/identifier> <https://orcid.org/0000-0002-2729-7743> .
+_:genid5 <https://schema.org/email> <mailto:koenig@inf.bi.rub.de> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/language> <http://id.loc.gov/vocabulary/iso639-1/de> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/language> <http://id.loc.gov/vocabulary/iso639-1/en> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/source> "https://github.com/RUB-Informatik-im-Bauwesen/twin4energy"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/title> "TWIN4Energy Sensor Data Ontology"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/dc/terms/title> "TWIN4Energy-Sensordatenontologie"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://purl.org/vocab/vann/preferredNamespacePrefix> "t4e-sensors" .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Die Ontologie beschreibt, welche Größen im Tunnelbetrieb erfasst werden, woher die Messwerte stammen und wie sie zu interpretieren sind."@de .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The ontology describes which quantities are measured during tunnel operation, where the measurements come from, and how the resulting values should be interpreted."@en .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2000/01/rdf-schema#label> "TWIN4Energy Sensor Data Ontology"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2000/01/rdf-schema#label> "TWIN4Energy-Sensordatenontologie"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/sensor> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/language
+<http://purl.org/dc/terms/language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#notation
+<http://www.w3.org/2004/02/skos/core#notation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/email
+<https://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/identifier
+<https://schema.org/identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/memberOf
+<https://schema.org/memberOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/name
+<https://schema.org/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/url
+<https://schema.org/url> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/channelQuantity
+<https://twin4energy.example.org/ns/t4e-sensors/channelQuantity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelQuantity> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e-sensors/DataChannel> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelQuantity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelQuantity> <http://www.w3.org/2000/01/rdf-schema#label> "Messgröße des Kanals"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/channelUnit
+<https://twin4energy.example.org/ns/t4e-sensors/channelUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelUnit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e-sensors/DataChannel> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelUnit> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/Unit> .
+<http://qudt.org/schema/qudt/Unit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/channelUnit> <http://www.w3.org/2000/01/rdf-schema#label> "Einheit des Kanals"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasChannel
+<https://twin4energy.example.org/ns/t4e-sensors/hasChannel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasChannel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasChannel> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/DataChannel> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasChannel> <http://www.w3.org/2000/01/rdf-schema#label> "hat Datenkanal"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint
+<https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Sensor> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint> <http://www.w3.org/2000/01/rdf-schema#label> "hat Messstelle"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod
+<https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Observation> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod> <http://www.w3.org/2000/01/rdf-schema#label> "Verarbeitungsmethode"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus
+<https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Observation> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Qualitätsstatus"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind
+<https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityKind> .
+<http://qudt.org/schema/qudt/QuantityKind> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://www.w3.org/2000/01/rdf-schema#label> "Größengattung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics
+<https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e-sensors/DataChannel> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics> <http://www.w3.org/2000/01/rdf-schema#label> "Wertsemantik"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/observationChannel
+<https://twin4energy.example.org/ns/t4e-sensors/observationChannel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/observationChannel> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/Observation> .
+<https://twin4energy.example.org/ns/t4e-sensors/observationChannel> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e-sensors/DataChannel> .
+<https://twin4energy.example.org/ns/t4e-sensors/observationChannel> <http://www.w3.org/2000/01/rdf-schema#label> "Beobachtungskanal"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit
+<https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/Unit> .
+<https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://www.w3.org/2000/01/rdf-schema#label> "Referenzeinheit"@de .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/schema/qudt/QuantityKind
+# 
+# http://qudt.org/schema/qudt/Unit
+# 
+# https://schema.org/Organization
+<https://schema.org/Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://schema.org/Person
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/DataChannel
+<https://twin4energy.example.org/ns/t4e-sensors/DataChannel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/DataChannel> <http://www.w3.org/2000/01/rdf-schema#label> "DataChannel"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/DataChannel> <http://www.w3.org/2000/01/rdf-schema#label> "Messdatenkanal"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint
+<https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint> <http://www.w3.org/2000/01/rdf-schema#label> "MeasurementPoint"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint> <http://www.w3.org/2000/01/rdf-schema#label> "Messstelle"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod
+<https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#oneOf> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Interpolation> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/CarryForward> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Calculation> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Aggregation> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> <http://www.w3.org/2000/01/rdf-schema#label> "ProcessingMethod"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> <http://www.w3.org/2000/01/rdf-schema#label> "Verarbeitungsmethode"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/QualityStatus
+<https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid12 .
+_:genid12 <http://www.w3.org/2002/07/owl#oneOf> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Valid> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Unchecked> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Suspect> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Missing> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Invalid> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> <http://www.w3.org/2000/01/rdf-schema#label> "QualityStatus"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> <http://www.w3.org/2000/01/rdf-schema#label> "Qualitätsstatus"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics
+<https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> <http://www.w3.org/2002/07/owl#equivalentClass> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#oneOf> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid22 .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> <http://www.w3.org/2000/01/rdf-schema#label> "ValueSemantics"@en .
+<https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> <http://www.w3.org/2000/01/rdf-schema#label> "Wertsemantik"@de .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/vocab/quantitykind/ActiveEnergy
+<http://qudt.org/vocab/quantitykind/ActiveEnergy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/quantitykind/Concentration
+<http://qudt.org/vocab/quantitykind/Concentration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/quantitykind/Luminance
+<http://qudt.org/vocab/quantitykind/Luminance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/quantitykind/ThermodynamicTemperature
+<http://qudt.org/vocab/quantitykind/ThermodynamicTemperature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/quantitykind/Time
+<http://qudt.org/vocab/quantitykind/Time> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/quantitykind/Velocity
+<http://qudt.org/vocab/quantitykind/Velocity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/CD-PER-M2
+<http://qudt.org/vocab/unit/CD-PER-M2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/DEG_C
+<http://qudt.org/vocab/unit/DEG_C> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/HR
+<http://qudt.org/vocab/unit/HR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/KiloW-HR
+<http://qudt.org/vocab/unit/KiloW-HR> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/M-PER-SEC
+<http://qudt.org/vocab/unit/M-PER-SEC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# http://qudt.org/vocab/unit/PPM
+<http://qudt.org/vocab/unit/PPM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Aggregation
+<https://twin4energy.example.org/ns/t4e-sensors/Aggregation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Aggregation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/Aggregation> <http://www.w3.org/2000/01/rdf-schema#label> "Aggregiert"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Calculation
+<https://twin4energy.example.org/ns/t4e-sensors/Calculation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Calculation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/Calculation> <http://www.w3.org/2000/01/rdf-schema#label> "Berechnet"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/CarryForward
+<https://twin4energy.example.org/ns/t4e-sensors/CarryForward> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/CarryForward> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/CarryForward> <http://www.w3.org/2000/01/rdf-schema#label> "Weitergetragen"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter
+<https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter> <http://www.w3.org/2000/01/rdf-schema#label> "Kumulierter Zählerstand"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement
+<https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Direkt gemessen"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate> <http://www.w3.org/2000/01/rdf-schema#label> "Momentane Rate"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue> <http://www.w3.org/2000/01/rdf-schema#label> "Momentaner Zustandswert"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Interpolation
+<https://twin4energy.example.org/ns/t4e-sensors/Interpolation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Interpolation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod> .
+<https://twin4energy.example.org/ns/t4e-sensors/Interpolation> <http://www.w3.org/2000/01/rdf-schema#label> "Interpoliert"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage> <http://www.w3.org/2000/01/rdf-schema#label> "Intervallmittelwert"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics> .
+<https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal> <http://www.w3.org/2000/01/rdf-schema#label> "Intervallsumme"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Invalid
+<https://twin4energy.example.org/ns/t4e-sensors/Invalid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Invalid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/Invalid> <http://www.w3.org/2000/01/rdf-schema#label> "Ungültig"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Missing
+<https://twin4energy.example.org/ns/t4e-sensors/Missing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Missing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/Missing> <http://www.w3.org/2000/01/rdf-schema#label> "Fehlend"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Suspect
+<https://twin4energy.example.org/ns/t4e-sensors/Suspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Suspect> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/Suspect> <http://www.w3.org/2000/01/rdf-schema#label> "Zweifelhaft"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Unchecked
+<https://twin4energy.example.org/ns/t4e-sensors/Unchecked> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Unchecked> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/Unchecked> <http://www.w3.org/2000/01/rdf-schema#label> "Ungeprüft"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/Valid
+<https://twin4energy.example.org/ns/t4e-sensors/Valid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/Valid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://twin4energy.example.org/ns/t4e-sensors/QualityStatus> .
+<https://twin4energy.example.org/ns/t4e-sensors/Valid> <http://www.w3.org/2000/01/rdf-schema#label> "Gültig"@de .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-co
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Concentration> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/PPM> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <http://www.w3.org/2000/01/rdf-schema#label> "CO-Konzentration"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-co> <http://www.w3.org/2004/02/skos/core#notation> "CO-Konzentration" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/ActiveEnergy> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/KiloW-HR> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <http://www.w3.org/2000/01/rdf-schema#label> "Einspeisung (Gesamtzaehler)"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung> <http://www.w3.org/2004/02/skos/core#notation> "Einspeisung (Gesamtzaehler)" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-l20
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Luminance> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/CD-PER-M2> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <http://www.w3.org/2000/01/rdf-schema#label> "L20 Aussenleuchtdichte"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-l20> <http://www.w3.org/2004/02/skos/core#notation> "L20 Aussenleuchtdichte" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Velocity> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/M-PER-SEC> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <http://www.w3.org/2000/01/rdf-schema#label> "Laengsstroemung"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung> <http://www.w3.org/2004/02/skos/core#notation> "Laengsstroemung" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-lfe
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Luminance> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/CD-PER-M2> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <http://www.w3.org/2000/01/rdf-schema#label> "Lfe Einsichtsstrecke"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfe> <http://www.w3.org/2004/02/skos/core#notation> "Lfe Einsichtsstrecke" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-lfi
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Luminance> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/CD-PER-M2> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <http://www.w3.org/2000/01/rdf-schema#label> "Lfi Innenstrecke"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-lfi> <http://www.w3.org/2004/02/skos/core#notation> "Lfi Innenstrecke" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/ActiveEnergy> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/KiloW-HR> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <http://www.w3.org/2000/01/rdf-schema#label> "PV-Ertrag"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag> <http://www.w3.org/2004/02/skos/core#notation> "PV-Ertrag" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/Time> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/HR> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <http://www.w3.org/2000/01/rdf-schema#label> "Strahlventilator Betriebsstunden"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden> <http://www.w3.org/2004/02/skos/core#notation> "Strahlventilator Betriebsstunden" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-temperatur
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/ThermodynamicTemperature> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/DEG_C> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <http://www.w3.org/2000/01/rdf-schema#label> "Temperatur"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-temperatur> <http://www.w3.org/2004/02/skos/core#notation> "Temperatur" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht
+<https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht> <http://www.w3.org/2000/01/rdf-schema#label> "Truebsicht"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht> <http://www.w3.org/2004/02/skos/core#notation> "Truebsicht" .
+# 
+# https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/sosa/ObservableProperty> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind> <http://qudt.org/vocab/quantitykind/ActiveEnergy> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit> <http://qudt.org/vocab/unit/KiloW-HR> .
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <http://www.w3.org/2000/01/rdf-schema#label> "Wirkarbeit"@de .
+<https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit> <http://www.w3.org/2004/02/skos/core#notation> "Wirkarbeit" .
+# 
+# https://www.ruhr-uni-bochum.de/
+<https://www.ruhr-uni-bochum.de/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.ruhr-uni-bochum.de/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .
+<https://www.ruhr-uni-bochum.de/> <https://schema.org/name> "Ruhr University Bochum"@en .
+<https://www.ruhr-uni-bochum.de/> <https://schema.org/name> "Ruhr-Universität Bochum"@de .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid24 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid29 .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Interpolation> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/CarryForward> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Calculation> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Aggregation> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid30 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDifferent> .
+_:genid36 <http://www.w3.org/2002/07/owl#distinctMembers> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid40 .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid39 .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Valid> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Unchecked> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Suspect> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Missing> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e-sensors/Invalid> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

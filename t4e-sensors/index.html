@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="resources/primer.css" media="screen"/>
+<link rel="stylesheet" href="resources/rec.css" media="screen"/>
+<link rel="stylesheet" href="resources/extra.css" media="screen"/>
+<link rel="stylesheet" href="resources/owl.css" media="screen"/>
+<link rel="stylesheet" href="resources/dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)"/>
+<link rel="stylesheet" href="resources/slider.css" media="screen"/>
+<meta name="color-scheme" content="dark light">
+<script type="module" src="resources/dark-mode-toggle.mjs"></script><div class="darkmode">
+	<dark-mode-toggle class="slider"></dark-mode-toggle>
+</div>
+ <title>TWIN4Energy Sensor Data Ontology</title>
+
+
+<!-- SCHEMA.ORG METADATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://twin4energy.example.org/ns/t4e-sensors/sensor","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://twin4energy.example.org/ns/t4e-sensors/sensor","name":"TWIN4Energy Sensor Data Ontology", "headline":"Document describing the ontology https://twin4energy.example.org/ns/t4e-sensors/sensor", "datePublished":"2026-12-04", "version":"1.0.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Markus König","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de"}], "contributor":[{"@type":"Person","name":"Philipp Hagedorn","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de"},{"@type":"Person","name":"Abdulaziz Baghdadi","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de"},{"@type":"Person","name":"Zuzan Azad","url":"https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de"},{"@type":"Person","name":"Götz Vollmann","url":"https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de"}]}</script>
+
+<script src="resources/jquery.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/marked@18.0.1/lib/marked.umd.min.js"></script> 
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.14.0/+esm';mermaid.initialize({startOnLoad:false});window.mermaid=mermaid;</script> 
+    <script> 
+function scrollToHash() {
+  var h = location.hash;
+  if (!h || h.length < 2) return;
+  var id;
+  try { id = decodeURIComponent(h.slice(1)); } catch (e) { id = h.slice(1); }
+  var el = document.getElementById(id);
+  if (el) el.scrollIntoView();
+}
+function loadHash() {
+  jQuery(".markdown").each(function(el){jQuery(this).after(marked.parse(jQuery(this).text())).remove()});
+  if (typeof window.mermaid !== 'undefined') { window.mermaid.run({ querySelector: 'pre code.language-mermaid' }); }
+  loadTOC();
+  scrollToHash();
+  if (document.readyState === 'complete') { setTimeout(scrollToHash, 300); }
+  else { window.addEventListener('load', function(){ setTimeout(scrollToHash, 300); }); }
+}
+function loadTOC(){
+	//process toc dynamically
+	  var t='<h2>Table of contents</h2><ul>';i = 1;j=0;
+	  jQuery(".list").each(function(){
+		if(jQuery(this).is('h2')){
+			if(j>0){
+				t+='</ul>';
+				j=0;
+			}
+			t+= '<li>'+i+'. <a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+			i++;
+		}
+		if(jQuery(this).is('h3')){
+			if(j==0){
+				t+='<ul>';
+			}
+			j++;
+			t+= '<li>'+(i-1)+'.'+j+'. '+'<a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+		}
+	  });
+	  t+='</ul>';
+	  $("#toc").html(t); 
+}
+$(function(){
+    loadHash();
+}); $.fn.ignore = function(sel){
+        return this.clone().find(sel||">*").remove().end();
+ }; 
+   </script> 
+  </head> 
+
+<body>
+<div class="container">
+<div class="head">
+<div style="float:right">language <a href="index-.html"><b></b></a> <a href="index-de.html"><b>de</b></a> <a href="index-en.html"><b>en</b></a> </div>
+<h1>TWIN4Energy Sensor Data Ontology</h1>
+<h2>Release: 2026-12-04</h2>
+
+
+<dl>
+<dt>This version:</dt>
+<dd><a href="https://twin4energy.example.org/ns/t4e-sensors/">https://twin4energy.example.org/ns/t4e-sensors/</a></dd>
+<dt>Latest version:</dt>
+<dd><a href="https://twin4energy.example.org/ns/t4e-sensors/sensor">https://twin4energy.example.org/ns/t4e-sensors/sensor</a></dd>
+<dt>Revision:</dt>
+<dd>1.0.0</dd>
+<dt>Authors:</dt>
+<dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de">Markus König</a><a href="mailto:koenig@inf.bi.rub.de">&#9993;</a></dd>
+
+<dt>Contributors:</dt>
+<dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de">Philipp Hagedorn</a><a href="mailto:philipp.hagedorn-n6v@rub.de">&#9993;</a></dd><dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de">Abdulaziz Baghdadi</a><a href="mailto:abdulaziz.baghdadi@rub.de">&#9993;</a></dd><dd><a href="https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de">Zuzan Azad</a><a href="mailto:zuzan.azad@rub.de">&#9993;</a></dd><dd><a href="https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de">Götz Vollmann</a></dd>
+
+<dt>Imported Ontologies:</dt>
+<dd><a href="http://www.w3.org/2006/time">time</a></dd><dd><a href="http://www.w3.org/ns/prov-o#">prov-o#</a></dd><dd><a href="http://www.w3.org/ns/sosa/">&lt;http://www.w3.org/ns/sosa/&gt;</a></dd>
+
+<dt>Source:</dt>
+<dd><a href="https://github.com/RUB-Informatik-im-Bauwesen/twin4energy">https://github.com/RUB-Informatik-im-Bauwesen/twin4energy</a></dd>
+
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
+</dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
+<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
+<dd>Markus König. TWIN4Energy Sensor Data Ontology. Revision: 1.0.0. Retrieved from: https://twin4energy.example.org/ns/t4e-sensors/</dd>
+</dl>
+
+<hr/>
+</div>
+<div class="status">
+<div>
+<span>Ontology Specification Draft</span>
+</div>
+</div><div id="toc"></div>  
+
+<!--OVERVIEW SECTION-->
+    <div id="overview"><h2 id="overv" class="list">TWIN4Energy Sensor Data Ontology: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This ontology has the following classes and properties.</span>
+<h4>Classes</h4>
+<ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel"
+         title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint"
+         title="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">MeasurementPoint</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"
+         title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"
+         title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"
+         title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a>
+   </li>
+</ul>
+<h4>Object Properties</h4><ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/observationChannel"
+         title="https://twin4energy.example.org/ns/t4e-sensors/observationChannel">Beobachtungskanal</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/channelUnit"
+         title="https://twin4energy.example.org/ns/t4e-sensors/channelUnit">Einheit des Kanals</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasChannel"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">hat Datenkanal</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint">hat Messstelle</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/channelQuantity"
+         title="https://twin4energy.example.org/ns/t4e-sensors/channelQuantity">Messgröße des Kanals</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus">Qualitätsstatus</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit"
+         title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod">Verarbeitungsmethode</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics"
+         title="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">Wertsemantik</a>
+   </li>
+</ul>
+<h4>Named Individuals</h4><ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Aggregation"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">Aggregiert</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Calculation"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Calculation">Berechnet</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-co"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-co">CO-Konzentration</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement"
+         title="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">Direkt gemessen</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung">Einspeisung (Gesamtzaehler)</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Missing"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Missing">Fehlend</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Valid"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Valid">Gültig</a>
+   </li>
+   <li>
+      <a href="#https://www.ruhr-uni-bochum.de/" title="https://www.ruhr-uni-bochum.de/">
+         <span>https://www.ruhr-uni-bochum.de/</span>
+      </a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Interpolation"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">Interpoliert</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage"
+         title="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">Intervallmittelwert</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal"
+         title="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">Intervallsumme</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter"
+         title="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">Kumulierter Zählerstand</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-l20"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-l20">L20 Aussenleuchtdichte</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung">Laengsstroemung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-lfe"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-lfe">Lfe Einsichtsstrecke</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-lfi"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-lfi">Lfi Innenstrecke</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate"
+         title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">Momentane Rate</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue"
+         title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">Momentaner Zustandswert</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag">PV-Ertrag</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden">Strahlventilator Betriebsstunden</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-temperatur"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-temperatur">Temperatur</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht">Truebsicht</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Unchecked"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">Ungeprüft</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Invalid"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Invalid">Ungültig</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/CarryForward"
+         title="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">Weitergetragen</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit"
+         title="https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit">Wirkarbeit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e-sensors/Suspect"
+         title="https://twin4energy.example.org/ns/t4e-sensors/Suspect">Zweifelhaft</a>
+   </li>
+</ul>
+<iframe src="webvowl/index.html"></iframe> 
+</div>
+   
+
+<!--CROSSREF SECTION-->
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for TWIN4Energy Sensor Data Ontology classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by TWIN4Energy Sensor Data Ontology.
+<div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint" title="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">MeasurementPoint</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">
+  <h3>DataChannel<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/DataChannel</p>
+  <dl class="description">
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/channelUnit" title="https://twin4energy.example.org/ns/t4e-sensors/channelUnit">Einheit des Kanals</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/channelQuantity" title="https://twin4energy.example.org/ns/t4e-sensors/channelQuantity">Messgröße des Kanals</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">Wertsemantik</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/observationChannel" title="https://twin4energy.example.org/ns/t4e-sensors/observationChannel">Beobachtungskanal</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasChannel" title="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">hat Datenkanal</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">
+  <h3>MeasurementPoint<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint</p>
+  <dl class="description">
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasChannel" title="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">hat Datenkanal</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint" title="https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint">hat Messstelle</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">
+  <h3>ProcessingMethod<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod</p>
+  <dl class="description">
+   <dt>is equivalent to</dt>
+   <dd>
+    { <a href="#https://twin4energy.example.org/ns/t4e-sensors/Aggregation" title="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">Aggregiert</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Calculation" title="https://twin4energy.example.org/ns/t4e-sensors/Calculation">Berechnet</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/CarryForward" title="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">Weitergetragen</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement" title="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">Direkt gemessen</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Interpolation" title="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">Interpoliert</a> <sup class="type-ni" title="named individual">ni</sup> }
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod">Verarbeitungsmethode</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>has members</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/Aggregation" title="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">Aggregiert</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Calculation" title="https://twin4energy.example.org/ns/t4e-sensors/Calculation">Berechnet</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement" title="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">Direkt gemessen</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Interpolation" title="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">Interpoliert</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/CarryForward" title="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">Weitergetragen</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">
+  <h3>QualityStatus<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/QualityStatus</p>
+  <dl class="description">
+   <dt>is equivalent to</dt>
+   <dd>
+    { <a href="#https://twin4energy.example.org/ns/t4e-sensors/Invalid" title="https://twin4energy.example.org/ns/t4e-sensors/Invalid">Ungültig</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Missing" title="https://twin4energy.example.org/ns/t4e-sensors/Missing">Fehlend</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Suspect" title="https://twin4energy.example.org/ns/t4e-sensors/Suspect">Zweifelhaft</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Unchecked" title="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">Ungeprüft</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/Valid" title="https://twin4energy.example.org/ns/t4e-sensors/Valid">Gültig</a> <sup class="type-ni" title="named individual">ni</sup> }
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus">Qualitätsstatus</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>has members</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/Missing" title="https://twin4energy.example.org/ns/t4e-sensors/Missing">Fehlend</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Valid" title="https://twin4energy.example.org/ns/t4e-sensors/Valid">Gültig</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Unchecked" title="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">Ungeprüft</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Invalid" title="https://twin4energy.example.org/ns/t4e-sensors/Invalid">Ungültig</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/Suspect" title="https://twin4energy.example.org/ns/t4e-sensors/Suspect">Zweifelhaft</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">
+  <h3>ValueSemantics<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics</p>
+  <dl class="description">
+   <dt>is equivalent to</dt>
+   <dd>
+    { <a href="#https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter" title="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">Kumulierter Zählerstand</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">Momentane Rate</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">Momentaner Zustandswert</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">Intervallmittelwert</a> <sup class="type-ni" title="named individual">ni</sup> , <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">Intervallsumme</a> <sup class="type-ni" title="named individual">ni</sup> }
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">Wertsemantik</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>has members</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">Intervallmittelwert</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">Intervallsumme</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter" title="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">Kumulierter Zählerstand</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">Momentane Rate</a> <sup class="type-ni" title="named individual">ni</sup>, <a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">Momentaner Zustandswert</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/observationChannel" title="https://twin4energy.example.org/ns/t4e-sensors/observationChannel">Beobachtungskanal</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/channelUnit" title="https://twin4energy.example.org/ns/t4e-sensors/channelUnit">Einheit des Kanals</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasChannel" title="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">hat Datenkanal</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint" title="https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint">hat Messstelle</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/channelQuantity" title="https://twin4energy.example.org/ns/t4e-sensors/channelQuantity">Messgröße des Kanals</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus">Qualitätsstatus</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod">Verarbeitungsmethode</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">Wertsemantik</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/observationChannel">
+  <h3>Beobachtungskanal<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/observationChannel</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Observation" target="_blank" title="http://www.w3.org/ns/sosa/Observation">Observation</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/channelUnit">
+  <h3>Einheit des Kanals<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/channelUnit</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/Unit" target="_blank" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">
+  <h3>Größengattung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityKind" target="_blank" title="http://qudt.org/schema/qudt/QuantityKind">Quantity Kind</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">
+  <h3>hat Datenkanal<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasChannel</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint" title="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">MeasurementPoint</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint">
+  <h3>hat Messstelle<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Sensor" target="_blank" title="http://www.w3.org/ns/sosa/Sensor">Sensor</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint" title="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">MeasurementPoint</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/channelQuantity">
+  <h3>Messgröße des Kanals<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/channelQuantity</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus">
+  <h3>Qualitätsstatus<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Observation" target="_blank" title="http://www.w3.org/ns/sosa/Observation">Observation</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">
+  <h3>Referenzeinheit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/Unit" target="_blank" title="http://qudt.org/schema/qudt/Unit">Unit</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod">
+  <h3>Verarbeitungsmethode<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="http://www.w3.org/ns/sosa/Observation" target="_blank" title="http://www.w3.org/ns/sosa/Observation">Observation</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">
+  <h3>Wertsemantik<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/DataChannel" title="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">DataChannel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+ <h3 id="namedindividuals" class="list">Named Individuals</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Aggregation" title="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">Aggregiert</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Calculation" title="https://twin4energy.example.org/ns/t4e-sensors/Calculation">Berechnet</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-co" title="https://twin4energy.example.org/ns/t4e-sensors/q-co">CO-Konzentration</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement" title="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">Direkt gemessen</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung" title="https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung">Einspeisung (Gesamtzaehler)</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Missing" title="https://twin4energy.example.org/ns/t4e-sensors/Missing">Fehlend</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Valid" title="https://twin4energy.example.org/ns/t4e-sensors/Valid">Gültig</a></li>
+  <li><a href="#https://www.ruhr-uni-bochum.de/" title="https://www.ruhr-uni-bochum.de/"> <span>https://www.ruhr-uni-bochum.de/</span> </a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Interpolation" title="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">Interpoliert</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">Intervallmittelwert</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal" title="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">Intervallsumme</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter" title="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">Kumulierter Zählerstand</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-l20" title="https://twin4energy.example.org/ns/t4e-sensors/q-l20">L20 Aussenleuchtdichte</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung" title="https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung">Laengsstroemung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-lfe" title="https://twin4energy.example.org/ns/t4e-sensors/q-lfe">Lfe Einsichtsstrecke</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-lfi" title="https://twin4energy.example.org/ns/t4e-sensors/q-lfi">Lfi Innenstrecke</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">Momentane Rate</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue" title="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">Momentaner Zustandswert</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag" title="https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag">PV-Ertrag</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden" title="https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden">Strahlventilator Betriebsstunden</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-temperatur" title="https://twin4energy.example.org/ns/t4e-sensors/q-temperatur">Temperatur</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht" title="https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht">Truebsicht</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Unchecked" title="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">Ungeprüft</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Invalid" title="https://twin4energy.example.org/ns/t4e-sensors/Invalid">Ungültig</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/CarryForward" title="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">Weitergetragen</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit" title="https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit">Wirkarbeit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e-sensors/Suspect" title="https://twin4energy.example.org/ns/t4e-sensors/Suspect">Zweifelhaft</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">
+  <h3>Aggregiert<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Aggregation</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Calculation">
+  <h3>Berechnet<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Calculation</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-co">
+  <h3>CO-Konzentration<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-co</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Concentration" target="_blank" title="http://qudt.org/vocab/quantitykind/Concentration">Concentration</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/PPM" target="_blank" title="http://qudt.org/vocab/unit/PPM">P P M</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"CO-Konzentration"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">
+  <h3>Direkt gemessen<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung">
+  <h3>Einspeisung (Gesamtzaehler)<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/ActiveEnergy" target="_blank" title="http://qudt.org/vocab/quantitykind/ActiveEnergy">Active Energy</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/KiloW-HR" target="_blank" title="http://qudt.org/vocab/unit/KiloW-HR">Kilo W H R</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Einspeisung (Gesamtzaehler)"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Missing">
+  <h3>Fehlend<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Missing</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Valid">
+  <h3>Gültig<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Valid</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://www.ruhr-uni-bochum.de/">
+  <h3>https://www.ruhr-uni-bochum.de/<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://www.ruhr-uni-bochum.de/</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="https://schema.org/Organization" target="_blank" title="https://schema.org/Organization">Organization</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="https://schema.org/name" target="_blank" title="https://schema.org/name">name</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Ruhr University Bochum"@en</span>
+   </dd>
+   <dd>
+    <a href="https://schema.org/name" target="_blank" title="https://schema.org/name">name</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Ruhr-Universität Bochum"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">
+  <h3>Interpoliert<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Interpolation</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">
+  <h3>Intervallmittelwert<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">
+  <h3>Intervallsumme<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">
+  <h3>Kumulierter Zählerstand<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-l20">
+  <h3>L20 Aussenleuchtdichte<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-l20</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Luminance" target="_blank" title="http://qudt.org/vocab/quantitykind/Luminance">Luminance</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/CD-PER-M2" target="_blank" title="http://qudt.org/vocab/unit/CD-PER-M2">C D P E R M2</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"L20 Aussenleuchtdichte"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung">
+  <h3>Laengsstroemung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Velocity" target="_blank" title="http://qudt.org/vocab/quantitykind/Velocity">Velocity</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/M-PER-SEC" target="_blank" title="http://qudt.org/vocab/unit/M-PER-SEC">M P E R S E C</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Laengsstroemung"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-lfe">
+  <h3>Lfe Einsichtsstrecke<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-lfe</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Luminance" target="_blank" title="http://qudt.org/vocab/quantitykind/Luminance">Luminance</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/CD-PER-M2" target="_blank" title="http://qudt.org/vocab/unit/CD-PER-M2">C D P E R M2</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Lfe Einsichtsstrecke"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-lfi">
+  <h3>Lfi Innenstrecke<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-lfi</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Luminance" target="_blank" title="http://qudt.org/vocab/quantitykind/Luminance">Luminance</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/CD-PER-M2" target="_blank" title="http://qudt.org/vocab/unit/CD-PER-M2">C D P E R M2</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Lfi Innenstrecke"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">
+  <h3>Momentane Rate<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">
+  <h3>Momentaner Zustandswert<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics" title="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">ValueSemantics</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag">
+  <h3>PV-Ertrag<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/ActiveEnergy" target="_blank" title="http://qudt.org/vocab/quantitykind/ActiveEnergy">Active Energy</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/KiloW-HR" target="_blank" title="http://qudt.org/vocab/unit/KiloW-HR">Kilo W H R</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"PV-Ertrag"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden">
+  <h3>Strahlventilator Betriebsstunden<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/Time" target="_blank" title="http://qudt.org/vocab/quantitykind/Time">Time</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/HR" target="_blank" title="http://qudt.org/vocab/unit/HR">H R</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Strahlventilator Betriebsstunden"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-temperatur">
+  <h3>Temperatur<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-temperatur</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature" target="_blank" title="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature">Thermodynamic Temperature</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/DEG_C" target="_blank" title="http://qudt.org/vocab/unit/DEG_C">D E G C</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Temperatur"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht">
+  <h3>Truebsicht<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Truebsicht"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">
+  <h3>Ungeprüft<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Unchecked</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Invalid">
+  <h3>Ungültig<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Invalid</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">
+  <h3>Weitergetragen<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/CarryForward</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod" title="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">ProcessingMethod</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit">
+  <h3>Wirkarbeit<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/ns/sosa/ObservableProperty" target="_blank" title="http://www.w3.org/ns/sosa/ObservableProperty">Observable Property</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind" title="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">Größengattung</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/quantitykind/ActiveEnergy" target="_blank" title="http://qudt.org/vocab/quantitykind/ActiveEnergy">Active Energy</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit" title="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">Referenzeinheit</a> <sup class="type-op" title="object property">op</sup> <a href="http://qudt.org/vocab/unit/KiloW-HR" target="_blank" title="http://qudt.org/vocab/unit/KiloW-HR">Kilo W H R</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#notation" target="_blank" title="http://www.w3.org/2004/02/skos/core#notation">notation</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Wirkarbeit"</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e-sensors/Suspect">
+  <h3>Zweifelhaft<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e-sensors/Suspect</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e-sensors/QualityStatus" title="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">QualityStatus</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
+</div>
+</div>
+</div>
+<div id="acknowledgments">
+<h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>
+The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
+</div>
+
+
+</div>
+</body>
+</html>

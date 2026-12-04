@@ -1,0 +1,838 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://twin4energy.example.org/ns/t4e-sensors/sensor#"
+     xml:base="https://twin4energy.example.org/ns/t4e-sensors/sensor"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="https://schema.org/"
+     xmlns:schema1="http://schema.org/"
+     xmlns:t4e-sensors="https://twin4energy.example.org/ns/t4e-sensors/">
+    <owl:Ontology rdf:about="https://twin4energy.example.org/ns/t4e-sensors/sensor">
+        <owl:versionIRI rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/"/>
+        <owl:imports rdf:resource="http://qudt.org/2.1/schema/qudt"/>
+        <owl:imports rdf:resource="http://www.w3.org/2006/time"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/prov-o"/>
+        <owl:imports rdf:resource="http://www.w3.org/ns/sosa/"/>
+        <terms:contributor rdf:nodeID="genid1"/>
+        <terms:contributor rdf:nodeID="genid2"/>
+        <terms:contributor rdf:nodeID="genid3"/>
+        <terms:contributor rdf:nodeID="genid4"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-04</terms:created>
+        <terms:creator rdf:nodeID="genid5"/>
+        <terms:language rdf:resource="http://id.loc.gov/vocabulary/iso639-1/de"/>
+        <terms:language rdf:resource="http://id.loc.gov/vocabulary/iso639-1/en"/>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:source rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/RUB-Informatik-im-Bauwesen/twin4energy</terms:source>
+        <terms:title xml:lang="en">TWIN4Energy Sensor Data Ontology</terms:title>
+        <terms:title xml:lang="de">TWIN4Energy-Sensordatenontologie</terms:title>
+        <vann:preferredNamespacePrefix>t4e-sensors</vann:preferredNamespacePrefix>
+        <rdfs:comment xml:lang="de">Die Ontologie beschreibt, welche Größen im Tunnelbetrieb erfasst werden, woher die Messwerte stammen und wie sie zu interpretieren sind.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The ontology describes which quantities are measured during tunnel operation, where the measurements come from, and how the resulting values should be interpreted.</rdfs:comment>
+        <rdfs:label xml:lang="en">TWIN4Energy Sensor Data Ontology</rdfs:label>
+        <rdfs:label xml:lang="de">TWIN4Energy-Sensordatenontologie</rdfs:label>
+        <owl:versionInfo>1.0.0</owl:versionInfo>
+    </owl:Ontology>
+    <rdf:Description rdf:nodeID="genid1">
+        <rdf:type rdf:resource="https://schema.org/Person"/>
+        <schema:email rdf:resource="mailto:philipp.hagedorn-n6v@rub.de"/>
+        <schema:identifier rdf:resource="https://orcid.org/0000-0002-6249-243X"/>
+        <schema:memberOf rdf:resource="https://www.ruhr-uni-bochum.de/"/>
+        <schema:name>Philipp Hagedorn</schema:name>
+        <schema:url rdf:resource="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid2">
+        <rdf:type rdf:resource="https://schema.org/Person"/>
+        <schema:email rdf:resource="mailto:abdulaziz.baghdadi@rub.de"/>
+        <schema:identifier rdf:resource="https://orcid.org/0009-0004-9993-8265"/>
+        <schema:memberOf rdf:resource="https://www.ruhr-uni-bochum.de/"/>
+        <schema:name>Abdulaziz Baghdadi</schema:name>
+        <schema:url rdf:resource="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid3">
+        <rdf:type rdf:resource="https://schema.org/Person"/>
+        <schema:email rdf:resource="mailto:zuzan.azad@rub.de"/>
+        <schema:memberOf rdf:resource="https://www.ruhr-uni-bochum.de/"/>
+        <schema:name>Zuzan Azad</schema:name>
+        <schema:url rdf:resource="https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid4">
+        <rdf:type rdf:resource="https://schema.org/Person"/>
+        <schema:memberOf rdf:resource="https://www.ruhr-uni-bochum.de/"/>
+        <schema:name>Götz Vollmann</schema:name>
+        <schema:url rdf:resource="https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de"/>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid5">
+        <rdf:type rdf:resource="https://schema.org/Person"/>
+        <schema:email rdf:resource="mailto:koenig@inf.bi.rub.de"/>
+        <schema:identifier rdf:resource="https://orcid.org/0000-0002-2729-7743"/>
+        <schema:memberOf rdf:resource="https://www.ruhr-uni-bochum.de/"/>
+        <schema:name>Markus König</schema:name>
+        <schema:url rdf:resource="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de"/>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/language"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#notation -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#notation"/>
+    
+
+
+    <!-- https://schema.org/email -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/email"/>
+    
+
+
+    <!-- https://schema.org/identifier -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/identifier"/>
+    
+
+
+    <!-- https://schema.org/memberOf -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/memberOf"/>
+    
+
+
+    <!-- https://schema.org/name -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/name"/>
+    
+
+
+    <!-- https://schema.org/url -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/url"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/channelQuantity -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/channelQuantity">
+        <rdfs:domain rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/DataChannel"/>
+        <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <rdfs:label xml:lang="de">Messgröße des Kanals</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/channelUnit -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/channelUnit">
+        <rdfs:domain rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/DataChannel"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="de">Einheit des Kanals</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasChannel -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasChannel">
+        <rdfs:domain rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/DataChannel"/>
+        <rdfs:label xml:lang="de">hat Datenkanal</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasMeasurementPoint">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint"/>
+        <rdfs:label xml:lang="de">hat Messstelle</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasProcessingMethod">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Verarbeitungsmethode</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasQualityStatus">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Qualitätsstatus</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasQudtQuantityKind">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/QuantityKind"/>
+        <rdfs:label xml:lang="de">Größengattung</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/hasValueSemantics">
+        <rdfs:domain rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/DataChannel"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Wertsemantik</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/observationChannel -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/observationChannel">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Observation"/>
+        <rdfs:range rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/DataChannel"/>
+        <rdfs:label xml:lang="de">Beobachtungskanal</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit -->
+
+
+    <owl:ObjectProperty rdf:about="https://twin4energy.example.org/ns/t4e-sensors/recommendedUnit">
+        <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <rdfs:range rdf:resource="http://qudt.org/schema/qudt/Unit"/>
+        <rdfs:label xml:lang="de">Referenzeinheit</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://qudt.org/schema/qudt/QuantityKind -->
+
+
+    <owl:Class rdf:about="http://qudt.org/schema/qudt/QuantityKind"/>
+    
+
+
+    <!-- http://qudt.org/schema/qudt/Unit -->
+
+
+    <owl:Class rdf:about="http://qudt.org/schema/qudt/Unit"/>
+    
+
+
+    <!-- https://schema.org/Organization -->
+
+
+    <owl:Class rdf:about="https://schema.org/Organization"/>
+    
+
+
+    <!-- https://schema.org/Person -->
+
+
+    <owl:Class rdf:about="https://schema.org/Person"/>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/DataChannel -->
+
+
+    <owl:Class rdf:about="https://twin4energy.example.org/ns/t4e-sensors/DataChannel">
+        <rdfs:label xml:lang="en">DataChannel</rdfs:label>
+        <rdfs:label xml:lang="de">Messdatenkanal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint -->
+
+
+    <owl:Class rdf:about="https://twin4energy.example.org/ns/t4e-sensors/MeasurementPoint">
+        <rdfs:label xml:lang="en">MeasurementPoint</rdfs:label>
+        <rdfs:label xml:lang="de">Messstelle</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod -->
+
+
+    <owl:Class rdf:about="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Aggregation"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Calculation"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CarryForward"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Interpolation"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:label xml:lang="en">ProcessingMethod</rdfs:label>
+        <rdfs:label xml:lang="de">Verarbeitungsmethode</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/QualityStatus -->
+
+
+    <owl:Class rdf:about="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Invalid"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Missing"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Suspect"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Unchecked"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Valid"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:label xml:lang="en">QualityStatus</rdfs:label>
+        <rdfs:label xml:lang="de">Qualitätsstatus</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics -->
+
+
+    <owl:Class rdf:about="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage"/>
+                    <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:label xml:lang="en">ValueSemantics</rdfs:label>
+        <rdfs:label xml:lang="de">Wertsemantik</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/ActiveEnergy -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/ActiveEnergy"/>
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/Concentration -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/Concentration"/>
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/Luminance -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/Luminance"/>
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/ThermodynamicTemperature -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"/>
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/Time -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/Time"/>
+    
+
+
+    <!-- http://qudt.org/vocab/quantitykind/Velocity -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/quantitykind/Velocity"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/CD-PER-M2 -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/CD-PER-M2"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/DEG_C -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/DEG_C"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/HR -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/HR"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/KiloW-HR -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/KiloW-HR"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/M-PER-SEC -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/M-PER-SEC"/>
+    
+
+
+    <!-- http://qudt.org/vocab/unit/PPM -->
+
+
+    <owl:NamedIndividual rdf:about="http://qudt.org/vocab/unit/PPM"/>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Aggregation -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Aggregation">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Aggregiert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Calculation -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Calculation">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Berechnet</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/CarryForward -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CarryForward">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Weitergetragen</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Kumulierter Zählerstand</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Direkt gemessen</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Momentane Rate</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Momentaner Zustandswert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Interpolation -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Interpolation">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ProcessingMethod"/>
+        <rdfs:label xml:lang="de">Interpoliert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Intervallmittelwert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/ValueSemantics"/>
+        <rdfs:label xml:lang="de">Intervallsumme</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Invalid -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Invalid">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Ungültig</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Missing -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Missing">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Fehlend</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Suspect -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Suspect">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Zweifelhaft</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Unchecked -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Unchecked">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Ungeprüft</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/Valid -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Valid">
+        <rdf:type rdf:resource="https://twin4energy.example.org/ns/t4e-sensors/QualityStatus"/>
+        <rdfs:label xml:lang="de">Gültig</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-co -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-co">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Concentration"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/PPM"/>
+        <rdfs:label xml:lang="de">CO-Konzentration</rdfs:label>
+        <skos:notation>CO-Konzentration</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-einspeisung">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ActiveEnergy"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/KiloW-HR"/>
+        <rdfs:label xml:lang="de">Einspeisung (Gesamtzaehler)</rdfs:label>
+        <skos:notation>Einspeisung (Gesamtzaehler)</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-l20 -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-l20">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Luminance"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/CD-PER-M2"/>
+        <rdfs:label xml:lang="de">L20 Aussenleuchtdichte</rdfs:label>
+        <skos:notation>L20 Aussenleuchtdichte</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-laengsstroemung">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Velocity"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/M-PER-SEC"/>
+        <rdfs:label xml:lang="de">Laengsstroemung</rdfs:label>
+        <skos:notation>Laengsstroemung</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-lfe -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-lfe">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Luminance"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/CD-PER-M2"/>
+        <rdfs:label xml:lang="de">Lfe Einsichtsstrecke</rdfs:label>
+        <skos:notation>Lfe Einsichtsstrecke</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-lfi -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-lfi">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Luminance"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/CD-PER-M2"/>
+        <rdfs:label xml:lang="de">Lfi Innenstrecke</rdfs:label>
+        <skos:notation>Lfi Innenstrecke</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-pv-ertrag">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ActiveEnergy"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/KiloW-HR"/>
+        <rdfs:label xml:lang="de">PV-Ertrag</rdfs:label>
+        <skos:notation>PV-Ertrag</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-sv-betriebsstunden">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/Time"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/HR"/>
+        <rdfs:label xml:lang="de">Strahlventilator Betriebsstunden</rdfs:label>
+        <skos:notation>Strahlventilator Betriebsstunden</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-temperatur -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-temperatur">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ThermodynamicTemperature"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/DEG_C"/>
+        <rdfs:label xml:lang="de">Temperatur</rdfs:label>
+        <skos:notation>Temperatur</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-truebsicht">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <rdfs:label xml:lang="de">Truebsicht</rdfs:label>
+        <skos:notation>Truebsicht</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit -->
+
+
+    <owl:NamedIndividual rdf:about="https://twin4energy.example.org/ns/t4e-sensors/q-wirkarbeit">
+        <rdf:type rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+        <t4e-sensors:hasQudtQuantityKind rdf:resource="http://qudt.org/vocab/quantitykind/ActiveEnergy"/>
+        <t4e-sensors:recommendedUnit rdf:resource="http://qudt.org/vocab/unit/KiloW-HR"/>
+        <rdfs:label xml:lang="de">Wirkarbeit</rdfs:label>
+        <skos:notation>Wirkarbeit</skos:notation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://www.ruhr-uni-bochum.de/ -->
+
+
+    <owl:NamedIndividual rdf:about="https://www.ruhr-uni-bochum.de/">
+        <rdf:type rdf:resource="https://schema.org/Organization"/>
+        <schema:name xml:lang="en">Ruhr University Bochum</schema:name>
+        <schema:name xml:lang="de">Ruhr-Universität Bochum</schema:name>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Aggregation"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Calculation"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CarryForward"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/DirectMeasurement"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Interpolation"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/CumulativeCounter"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousRate"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/InstantaneousValue"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalAverage"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/IntervalTotal"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Invalid"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Missing"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Suspect"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Unchecked"/>
+            <rdf:Description rdf:about="https://twin4energy.example.org/ns/t4e-sensors/Valid"/>
+        </owl:distinctMembers>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+
