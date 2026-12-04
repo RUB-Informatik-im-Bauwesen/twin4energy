@@ -1,0 +1,938 @@
+@prefix : <https://twin4energy.example.org/ns/t4e/tunnel#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://twin4energy.example.org/ns/t4e/tunnel#> .
+
+<https://twin4energy.example.org/ns/t4e/tunnel> rdf:type owl:Ontology ;
+                                                 owl:versionIRI <https://twin4energy.example.org/ns/t4e/version/1.0.0/tunnel> ;
+                                                 owl:imports <http://qudt.org/2.1/schema/qudt> ;
+                                                 <http://purl.org/dc/terms/contributor> _:genid1 ,
+                                                                                        _:genid2 ,
+                                                                                        _:genid3 ,
+                                                                                        _:genid4 ;
+                                                 <http://purl.org/dc/terms/created> "2026-12-04"^^xsd:date ;
+                                                 <http://purl.org/dc/terms/creator> _:genid5 ;
+                                                 <http://purl.org/dc/terms/language> <http://id.loc.gov/vocabulary/iso639-1/de> ,
+                                                                                     <http://id.loc.gov/vocabulary/iso639-1/en> ;
+                                                 <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+                                                 <http://purl.org/dc/terms/source> "https://github.com/RUB-Informatik-im-Bauwesen/twin4energy"^^xsd:anyURI ;
+                                                 <http://purl.org/dc/terms/title> "TWIN4Energy Tunnel Ontology"@en ,
+                                                                                  "TWIN4Energy-Tunnelontologie"@de ;
+                                                 <http://purl.org/vocab/vann/preferredNamespacePrefix> "t4e" ;
+                                                 rdfs:comment "Die Ontologie beschreibt Straßentunnel, ihre bauliche Gliederung und ihre betriebstechnischen Anlagen als Grundlage für das Energiemanagement."@de ,
+                                                              "The ontology describes road tunnels, their physical layout, and their operational systems to support energy management."@en ;
+                                                 rdfs:label "TWIN4Energy Tunnel Ontology"@en ,
+                                                            "TWIN4Energy-Tunnelontologie"@de ;
+                                                 owl:versionInfo "1.0.0" .
+
+_:genid1 rdf:type <https://schema.org/Person> ;
+          <https://schema.org/email> <mailto:philipp.hagedorn-n6v@rub.de> ;
+          <https://schema.org/identifier> <https://orcid.org/0000-0002-6249-243X> ;
+          <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> ;
+          <https://schema.org/name> "Philipp Hagedorn" ;
+          <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de> .
+
+_:genid2 rdf:type <https://schema.org/Person> ;
+          <https://schema.org/email> <mailto:abdulaziz.baghdadi@rub.de> ;
+          <https://schema.org/identifier> <https://orcid.org/0009-0004-9993-8265> ;
+          <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> ;
+          <https://schema.org/name> "Abdulaziz Baghdadi" ;
+          <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de> .
+
+_:genid3 rdf:type <https://schema.org/Person> ;
+          <https://schema.org/email> <mailto:zuzan.azad@rub.de> ;
+          <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> ;
+          <https://schema.org/name> "Zuzan Azad" ;
+          <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de> .
+
+_:genid4 rdf:type <https://schema.org/Person> ;
+          <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> ;
+          <https://schema.org/name> "Götz Vollmann" ;
+          <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de> .
+
+_:genid5 rdf:type <https://schema.org/Person> ;
+          <https://schema.org/email> <mailto:koenig@inf.bi.rub.de> ;
+          <https://schema.org/identifier> <https://orcid.org/0000-0002-2729-7743> ;
+          <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> ;
+          <https://schema.org/name> "Markus König" ;
+          <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/language
+<http://purl.org/dc/terms/language> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#inScheme
+<http://www.w3.org/2004/02/skos/core#inScheme> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#prefLabel
+<http://www.w3.org/2004/02/skos/core#prefLabel> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/email
+<https://schema.org/email> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/identifier
+<https://schema.org/identifier> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/memberOf
+<https://schema.org/memberOf> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/name
+<https://schema.org/name> rdf:type owl:AnnotationProperty .
+
+
+###  https://schema.org/url
+<https://schema.org/url> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://twin4energy.example.org/ns/t4e/annualSunshineDuration
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> rdf:type owl:ObjectProperty ;
+                                                                rdfs:domain <https://twin4energy.example.org/ns/t4e/Portal> ;
+                                                                rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                                rdfs:comment "Bezugsjahr und Herkunft am Ergebniswert dokumentieren."@de ;
+                                                                rdfs:label "Jährliche Sonnenscheindauer"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/azimuth
+<https://twin4energy.example.org/ns/t4e/azimuth> rdf:type owl:ObjectProperty ;
+                                                 rdfs:domain <https://twin4energy.example.org/ns/t4e/PvPlant> ;
+                                                 rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                 rdfs:label "Azimut"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/belongsToSystem
+<https://twin4energy.example.org/ns/t4e/belongsToSystem> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain [ rdf:type owl:Class ;
+                                                                       owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                     <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                     <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                                   )
+                                                                     ] ;
+                                                         rdfs:range <https://twin4energy.example.org/ns/t4e/TechnicalSystem> ;
+                                                         rdfs:label "gehört zu System"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/connectedTo
+<https://twin4energy.example.org/ns/t4e/connectedTo> rdf:type owl:ObjectProperty ,
+                                                              owl:SymmetricProperty ;
+                                                     rdfs:domain [ rdf:type owl:Class ;
+                                                                   owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                 <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                 <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                               )
+                                                                 ] ;
+                                                     rdfs:range [ rdf:type owl:Class ;
+                                                                  owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                              )
+                                                                ] ;
+                                                     rdfs:label "verbunden mit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/controls
+<https://twin4energy.example.org/ns/t4e/controls> rdf:type owl:ObjectProperty ;
+                                                  rdfs:domain [ rdf:type owl:Class ;
+                                                                owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                              <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                              <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                            )
+                                                              ] ;
+                                                  rdfs:range [ rdf:type owl:Class ;
+                                                               owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                             <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                             <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                           )
+                                                             ] ;
+                                                  rdfs:label "steuert"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/endPosition
+<https://twin4energy.example.org/ns/t4e/endPosition> rdf:type owl:ObjectProperty ;
+                                                     rdfs:domain [ rdf:type owl:Class ;
+                                                                   owl:unionOf ( <https://twin4energy.example.org/ns/t4e/Roadway>
+                                                                                 <https://twin4energy.example.org/ns/t4e/Zone>
+                                                                               )
+                                                                 ] ;
+                                                     rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                     rdfs:label "Zone-Endposition"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hasCategory
+<https://twin4energy.example.org/ns/t4e/hasCategory> rdf:type owl:ObjectProperty ;
+                                                     rdfs:domain [ rdf:type owl:Class ;
+                                                                   owl:unionOf ( <https://twin4energy.example.org/ns/t4e/ComponentType>
+                                                                                 <https://twin4energy.example.org/ns/t4e/TunnelObject>
+                                                                               )
+                                                                 ] ;
+                                                     rdfs:range <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                     rdfs:label "fachliche Kategorie"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hasComponentType
+<https://twin4energy.example.org/ns/t4e/hasComponentType> rdf:type owl:ObjectProperty ;
+                                                          rdfs:domain <https://twin4energy.example.org/ns/t4e/TechnicalComponent> ;
+                                                          rdfs:range <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                          rdfs:label "Komponententyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hasFanType
+<https://twin4energy.example.org/ns/t4e/hasFanType> rdf:type owl:ObjectProperty ;
+                                                    rdfs:subPropertyOf <https://twin4energy.example.org/ns/t4e/hasComponentType> ;
+                                                    rdfs:domain <https://twin4energy.example.org/ns/t4e/Fan> ;
+                                                    rdfs:range <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                    rdfs:label "Ventilatortyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hasMember
+<https://twin4energy.example.org/ns/t4e/hasMember> rdf:type owl:ObjectProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/EquipmentGroup> ;
+                                                   rdfs:range <https://twin4energy.example.org/ns/t4e/TechnicalComponent> ;
+                                                   rdfs:label "hat Mitglied"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hasPart
+<https://twin4energy.example.org/ns/t4e/hasPart> rdf:type owl:ObjectProperty ;
+                                                 owl:inverseOf <https://twin4energy.example.org/ns/t4e/partOf> ;
+                                                 rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                 rdfs:range <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                 rdfs:label "hat Bestandteil"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/impellerDiameter
+<https://twin4energy.example.org/ns/t4e/impellerDiameter> rdf:type owl:ObjectProperty ;
+                                                          rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                          rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                          rdfs:label "Laufraddurchmesser"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/length
+<https://twin4energy.example.org/ns/t4e/length> rdf:type owl:ObjectProperty ;
+                                                rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                rdfs:label "Länge"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/locatedIn
+<https://twin4energy.example.org/ns/t4e/locatedIn> rdf:type owl:ObjectProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                   rdfs:range <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                   rdfs:label "befindet sich in"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/longitudinalPosition
+<https://twin4energy.example.org/ns/t4e/longitudinalPosition> rdf:type owl:ObjectProperty ;
+                                                              rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                              rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                              rdfs:label "Längsposition"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue> rdf:type owl:ObjectProperty ;
+                                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/Roadway> ;
+                                                                   rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                                   rdfs:label "Leuchtdichtekoeffizient q0 mit Einheit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/motorEfficiency
+<https://twin4energy.example.org/ns/t4e/motorEfficiency> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                         rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                         rdfs:label "Motorwirkungsgrad"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/motorPower
+<https://twin4energy.example.org/ns/t4e/motorPower> rdf:type owl:ObjectProperty ;
+                                                    rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                    rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                    rdfs:label "Motorleistung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/outletVelocity
+<https://twin4energy.example.org/ns/t4e/outletVelocity> rdf:type owl:ObjectProperty ;
+                                                        rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                        rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                        rdfs:label "Ausblasgeschwindigkeit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/partOf
+<https://twin4energy.example.org/ns/t4e/partOf> rdf:type owl:ObjectProperty ,
+                                                         owl:TransitiveProperty ;
+                                                rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                rdfs:range <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                rdfs:label "Teil von"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/pavementMaterial
+<https://twin4energy.example.org/ns/t4e/pavementMaterial> rdf:type owl:ObjectProperty ;
+                                                          rdfs:domain <https://twin4energy.example.org/ns/t4e/Roadway> ;
+                                                          rdfs:range <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                          rdfs:label "Belagsmaterial"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/peakPower
+<https://twin4energy.example.org/ns/t4e/peakPower> rdf:type owl:ObjectProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/PvPlant> ;
+                                                   rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                   rdfs:label "PV-Spitzenleistung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ratedPower
+<https://twin4energy.example.org/ns/t4e/ratedPower> rdf:type owl:ObjectProperty ;
+                                                    rdfs:domain [ rdf:type owl:Class ;
+                                                                  owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                              )
+                                                                ] ;
+                                                    rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                    rdfs:label "Nennleistung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/rotationalSpeed
+<https://twin4energy.example.org/ns/t4e/rotationalSpeed> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                         rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                         rdfs:label "Drehzahl"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/serves
+<https://twin4energy.example.org/ns/t4e/serves> rdf:type owl:ObjectProperty ;
+                                                rdfs:domain <https://twin4energy.example.org/ns/t4e/TechnicalSystem> ;
+                                                rdfs:range <https://twin4energy.example.org/ns/t4e/SpatialElement> ;
+                                                rdfs:label "versorgt räumlich"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/speedLimit
+<https://twin4energy.example.org/ns/t4e/speedLimit> rdf:type owl:ObjectProperty ;
+                                                    rdfs:domain <https://twin4energy.example.org/ns/t4e/Tube> ;
+                                                    rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                    rdfs:label "Höchstgeschwindigkeit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/startPosition
+<https://twin4energy.example.org/ns/t4e/startPosition> rdf:type owl:ObjectProperty ;
+                                                       rdfs:domain [ rdf:type owl:Class ;
+                                                                     owl:unionOf ( <https://twin4energy.example.org/ns/t4e/Roadway>
+                                                                                   <https://twin4energy.example.org/ns/t4e/Zone>
+                                                                                 )
+                                                                   ] ;
+                                                       rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                       rdfs:label "Anfangsposition"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/stationingReference
+<https://twin4energy.example.org/ns/t4e/stationingReference> rdf:type owl:ObjectProperty ;
+                                                             rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                             rdfs:range <https://twin4energy.example.org/ns/t4e/Tube> ;
+                                                             rdfs:label "Bezugsröhre der Stationierung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/suppliesEnergyTo
+<https://twin4energy.example.org/ns/t4e/suppliesEnergyTo> rdf:type owl:ObjectProperty ;
+                                                          rdfs:domain [ rdf:type owl:Class ;
+                                                                        owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                      <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                      <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                                    )
+                                                                      ] ;
+                                                          rdfs:range [ rdf:type owl:Class ;
+                                                                       owl:unionOf ( <https://twin4energy.example.org/ns/t4e/EquipmentGroup>
+                                                                                     <https://twin4energy.example.org/ns/t4e/TechnicalComponent>
+                                                                                     <https://twin4energy.example.org/ns/t4e/TechnicalSystem>
+                                                                                   )
+                                                                     ] ;
+                                                          rdfs:label "versorgt mit Energie"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/tiltAngle
+<https://twin4energy.example.org/ns/t4e/tiltAngle> rdf:type owl:ObjectProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/PvPlant> ;
+                                                   rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                   rdfs:label "Neigung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ventilationMode
+<https://twin4energy.example.org/ns/t4e/ventilationMode> rdf:type owl:ObjectProperty ;
+                                                         rdfs:domain <https://twin4energy.example.org/ns/t4e/TechnicalSystem> ;
+                                                         rdfs:range <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                         rdfs:label "Lüftungsprinzip"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/volumeFlowRate
+<https://twin4energy.example.org/ns/t4e/volumeFlowRate> rdf:type owl:ObjectProperty ;
+                                                        rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                        rdfs:range <http://qudt.org/schema/qudt/QuantityValue> ;
+                                                        rdfs:label "Volumenstrom"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/zoneType
+<https://twin4energy.example.org/ns/t4e/zoneType> rdf:type owl:ObjectProperty ;
+                                                  rdfs:domain <https://twin4energy.example.org/ns/t4e/Zone> ;
+                                                  rdfs:range <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                  rdfs:label "Zonentyp"@de .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://twin4energy.example.org/ns/t4e/code
+<https://twin4energy.example.org/ns/t4e/code> rdf:type owl:DatatypeProperty ;
+                                              rdfs:domain <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                              rdfs:range xsd:string ;
+                                              rdfs:label "Kurzkennung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/direction
+<https://twin4energy.example.org/ns/t4e/direction> rdf:type owl:DatatypeProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/Tube> ;
+                                                   rdfs:range xsd:string ;
+                                                   rdfs:label "Fahrtrichtung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/fanCount
+<https://twin4energy.example.org/ns/t4e/fanCount> rdf:type owl:DatatypeProperty ;
+                                                  rdfs:domain <https://twin4energy.example.org/ns/t4e/EquipmentGroup> ;
+                                                  rdfs:range xsd:integer ;
+                                                  rdfs:label "Ventilatoranzahl"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/hazardClass
+<https://twin4energy.example.org/ns/t4e/hazardClass> rdf:type owl:DatatypeProperty ;
+                                                     rdfs:domain <https://twin4energy.example.org/ns/t4e/Tunnel> ;
+                                                     rdfs:range xsd:string ;
+                                                     rdfs:label "Gefährdungsklasse"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/kilometerReference
+<https://twin4energy.example.org/ns/t4e/kilometerReference> rdf:type owl:DatatypeProperty ;
+                                                            rdfs:domain <https://twin4energy.example.org/ns/t4e/Portal> ;
+                                                            rdfs:range xsd:string ;
+                                                            rdfs:label "Kilometerreferenz"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/laneCount
+<https://twin4energy.example.org/ns/t4e/laneCount> rdf:type owl:DatatypeProperty ;
+                                                   rdfs:domain <https://twin4energy.example.org/ns/t4e/Tube> ;
+                                                   rdfs:range xsd:integer ;
+                                                   rdfs:label "Spurzahl"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/luminanceCoefficient
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> rdf:type owl:DatatypeProperty ;
+                                                              rdfs:domain <https://twin4energy.example.org/ns/t4e/Roadway> ;
+                                                              rdfs:range xsd:decimal ;
+                                                              rdfs:comment "Bestandswert; Einheit vor Migration verifizieren. Für neue Daten luminanceCoefficientValue verwenden."@de ;
+                                                              rdfs:label "Leuchtdichtekoeffizient q0"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/performanceRatio
+<https://twin4energy.example.org/ns/t4e/performanceRatio> rdf:type owl:DatatypeProperty ;
+                                                          rdfs:domain <https://twin4energy.example.org/ns/t4e/ComponentType> ;
+                                                          rdfs:range xsd:decimal ;
+                                                          rdfs:label "Performance Ratio"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/roadType
+<https://twin4energy.example.org/ns/t4e/roadType> rdf:type owl:DatatypeProperty ;
+                                                  rdfs:domain <https://twin4energy.example.org/ns/t4e/Tunnel> ;
+                                                  rdfs:range xsd:string ;
+                                                  rdfs:label "Straßentyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/trafficType
+<https://twin4energy.example.org/ns/t4e/trafficType> rdf:type owl:DatatypeProperty ;
+                                                     rdfs:domain <https://twin4energy.example.org/ns/t4e/Tunnel> ;
+                                                     rdfs:range xsd:string ;
+                                                     rdfs:label "Verkehrsart"@de .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://qudt.org/schema/qudt/QuantityValue
+<http://qudt.org/schema/qudt/QuantityValue> rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+<http://www.w3.org/2004/02/skos/core#Concept> rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#ConceptScheme
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> rdf:type owl:Class .
+
+
+###  https://schema.org/Person
+<https://schema.org/Person> rdf:type owl:Class .
+
+
+###  https://twin4energy.example.org/ns/t4e/ComponentType
+<https://twin4energy.example.org/ns/t4e/ComponentType> rdf:type owl:Class ;
+                                                       rdfs:label "ComponentType"@en ,
+                                                                  "Komponententyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/EnergyMeter
+<https://twin4energy.example.org/ns/t4e/EnergyMeter> rdf:type owl:Class ;
+                                                     rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TechnicalComponent> ;
+                                                     rdfs:label "Energiezähler"@de ,
+                                                                "EnergyMeter"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/EquipmentGroup
+<https://twin4energy.example.org/ns/t4e/EquipmentGroup> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                        rdfs:label "EquipmentGroup"@en ,
+                                                                   "Komponentengruppe"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Fan
+<https://twin4energy.example.org/ns/t4e/Fan> rdf:type owl:Class ;
+                                             rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TechnicalComponent> ;
+                                             rdfs:label "Fan"@en ,
+                                                        "Ventilator"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Luminaire
+<https://twin4energy.example.org/ns/t4e/Luminaire> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TechnicalComponent> ;
+                                                   rdfs:label "Leuchte"@de ,
+                                                              "Luminaire"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/Portal
+<https://twin4energy.example.org/ns/t4e/Portal> rdf:type owl:Class ;
+                                                rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                rdfs:label "Portal"@de ,
+                                                           "Portal"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/PvPlant
+<https://twin4energy.example.org/ns/t4e/PvPlant> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TechnicalSystem> ;
+                                                 rdfs:label "PV-Anlage"@de ,
+                                                            "PvPlant"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/Roadway
+<https://twin4energy.example.org/ns/t4e/Roadway> rdf:type owl:Class ;
+                                                 rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                 rdfs:label "Fahrbahn"@de ,
+                                                            "Roadway"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/SpatialElement
+<https://twin4energy.example.org/ns/t4e/SpatialElement> rdf:type owl:Class ;
+                                                        rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                        rdfs:label "Räumlicher Bereich"@de ,
+                                                                   "SpatialElement"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/TechnicalComponent
+<https://twin4energy.example.org/ns/t4e/TechnicalComponent> rdf:type owl:Class ;
+                                                            rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                            rdfs:label "TechnicalComponent"@en ,
+                                                                       "Technische Komponente"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/TechnicalSystem
+<https://twin4energy.example.org/ns/t4e/TechnicalSystem> rdf:type owl:Class ;
+                                                         rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                         rdfs:label "TechnicalSystem"@en ,
+                                                                    "Technisches System"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Tube
+<https://twin4energy.example.org/ns/t4e/Tube> rdf:type owl:Class ;
+                                              rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/SpatialElement> ;
+                                              rdfs:label "Tube"@en ,
+                                                         "Tunnelröhre"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Tunnel
+<https://twin4energy.example.org/ns/t4e/Tunnel> rdf:type owl:Class ;
+                                                rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/TunnelObject> ;
+                                                rdfs:label "Tunnel"@de ,
+                                                           "Tunnel"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/TunnelObject
+<https://twin4energy.example.org/ns/t4e/TunnelObject> rdf:type owl:Class ;
+                                                      rdfs:label "TunnelObject"@en ,
+                                                                 "Tunnelobjekt"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Zone
+<https://twin4energy.example.org/ns/t4e/Zone> rdf:type owl:Class ;
+                                              rdfs:subClassOf <https://twin4energy.example.org/ns/t4e/SpatialElement> ;
+                                              rdfs:label "Räumliche Zone"@de ,
+                                                         "Zone"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://twin4energy.example.org/ns/t4e/Asphalt
+<https://twin4energy.example.org/ns/t4e/Asphalt> rdf:type owl:NamedIndividual ,
+                                                          <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                 rdfs:label "Asphalt"@de ;
+                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/PavementMaterial> ;
+                                                 <http://www.w3.org/2004/02/skos/core#prefLabel> "Asphalt"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Auxiliary
+<https://twin4energy.example.org/ns/t4e/Auxiliary> rdf:type owl:NamedIndividual ,
+                                                            <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                   <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                                   <http://www.w3.org/2004/02/skos/core#prefLabel> "Hilfsbauwerk"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/AxialFan
+<https://twin4energy.example.org/ns/t4e/AxialFan> rdf:type owl:NamedIndividual ,
+                                                           <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                  <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                  <http://www.w3.org/2004/02/skos/core#prefLabel> "Axialventilator"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/BatteryStorage
+<https://twin4energy.example.org/ns/t4e/BatteryStorage> rdf:type owl:NamedIndividual ,
+                                                                 <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                        <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                        <http://www.w3.org/2004/02/skos/core#prefLabel> "Batteriespeicher"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Cavity
+<https://twin4energy.example.org/ns/t4e/Cavity> rdf:type owl:NamedIndividual ,
+                                                         <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                                <http://www.w3.org/2004/02/skos/core#prefLabel> "Kaverne"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ComponentCategory
+<https://twin4energy.example.org/ns/t4e/ComponentCategory> rdf:type owl:NamedIndividual ,
+                                                                    <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                           <http://www.w3.org/2004/02/skos/core#prefLabel> "ComponentCategory"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/Concrete
+<https://twin4energy.example.org/ns/t4e/Concrete> rdf:type owl:NamedIndividual ,
+                                                           <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                  rdfs:label "Beton"@de ;
+                                                  <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/PavementMaterial> ;
+                                                  <http://www.w3.org/2004/02/skos/core#prefLabel> "Beton"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ControlStation
+<https://twin4energy.example.org/ns/t4e/ControlStation> rdf:type owl:NamedIndividual ,
+                                                                 <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                        <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                        <http://www.w3.org/2004/02/skos/core#prefLabel> "Leitstation"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ControlSystem
+<https://twin4energy.example.org/ns/t4e/ControlSystem> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Leittechnik"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Controller
+<https://twin4energy.example.org/ns/t4e/Controller> rdf:type owl:NamedIndividual ,
+                                                             <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                    <http://www.w3.org/2004/02/skos/core#prefLabel> "Steuergerät"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/EmergencyExit
+<https://twin4energy.example.org/ns/t4e/EmergencyExit> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Notausgang"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/EmergencyTelephone
+<https://twin4energy.example.org/ns/t4e/EmergencyTelephone> rdf:type owl:NamedIndividual ,
+                                                                     <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                            <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                            <http://www.w3.org/2004/02/skos/core#prefLabel> "Notruftelefon"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/EnergyMeterType
+<https://twin4energy.example.org/ns/t4e/EnergyMeterType> rdf:type owl:NamedIndividual ,
+                                                                  <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                         <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "Zählertyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/EnergySupplySystem
+<https://twin4energy.example.org/ns/t4e/EnergySupplySystem> rdf:type owl:NamedIndividual ,
+                                                                     <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                            <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                            <http://www.w3.org/2004/02/skos/core#prefLabel> "Energieversorgung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/FanType
+<https://twin4energy.example.org/ns/t4e/FanType> rdf:type owl:NamedIndividual ,
+                                                          <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                 <http://www.w3.org/2004/02/skos/core#prefLabel> "Ventilatortyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/FireDetector
+<https://twin4energy.example.org/ns/t4e/FireDetector> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Brandmelder"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/InteriorZone
+<https://twin4energy.example.org/ns/t4e/InteriorZone> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      rdfs:label "Innestrecke"@de ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Innestrecke"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Inverter
+<https://twin4energy.example.org/ns/t4e/Inverter> rdf:type owl:NamedIndividual ,
+                                                           <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                  <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                  <http://www.w3.org/2004/02/skos/core#prefLabel> "Wechselrichter"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/JetFan
+<https://twin4energy.example.org/ns/t4e/JetFan> rdf:type owl:NamedIndividual ,
+                                                         <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                <http://www.w3.org/2004/02/skos/core#prefLabel> "Strahlventilator"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/LightingController
+<https://twin4energy.example.org/ns/t4e/LightingController> rdf:type owl:NamedIndividual ,
+                                                                     <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                            <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                            <http://www.w3.org/2004/02/skos/core#prefLabel> "Beleuchtungssteuergerät"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/LightingGroup
+<https://twin4energy.example.org/ns/t4e/LightingGroup> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Leuchtengruppe"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/LightingSystem
+<https://twin4energy.example.org/ns/t4e/LightingSystem> rdf:type owl:NamedIndividual ,
+                                                                 <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                        <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                        <http://www.w3.org/2004/02/skos/core#prefLabel> "Beleuchtung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Longitudinal
+<https://twin4energy.example.org/ns/t4e/Longitudinal> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      rdfs:label "Längslüftung"@de ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Längslüftung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/LuminaireType
+<https://twin4energy.example.org/ns/t4e/LuminaireType> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Leuchtentyp"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Outside
+<https://twin4energy.example.org/ns/t4e/Outside> rdf:type owl:NamedIndividual ,
+                                                          <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                 rdfs:label "außen"@de ;
+                                                 <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> ;
+                                                 <http://www.w3.org/2004/02/skos/core#prefLabel> "außen"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/PavementMaterial
+<https://twin4energy.example.org/ns/t4e/PavementMaterial> rdf:type owl:NamedIndividual ,
+                                                                   <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                          <http://www.w3.org/2004/02/skos/core#prefLabel> "PavementMaterial"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/PavementSection
+<https://twin4energy.example.org/ns/t4e/PavementSection> rdf:type owl:NamedIndividual ,
+                                                                  <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                         <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "Belagsabschnitt"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Photovoltaic
+<https://twin4energy.example.org/ns/t4e/Photovoltaic> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Photovoltaik"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/PowerStation
+<https://twin4energy.example.org/ns/t4e/PowerStation> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Energieversorgungsstation"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/SafetyElement
+<https://twin4energy.example.org/ns/t4e/SafetyElement> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Sicherheitselement"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/SafetySystem
+<https://twin4energy.example.org/ns/t4e/SafetySystem> rdf:type owl:NamedIndividual ,
+                                                               <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                      <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                      <http://www.w3.org/2004/02/skos/core#prefLabel> "Sicherheit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/SemiTransversal
+<https://twin4energy.example.org/ns/t4e/SemiTransversal> rdf:type owl:NamedIndividual ,
+                                                                  <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                         <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> ;
+                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "Halbquerlüftung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Shaft
+<https://twin4energy.example.org/ns/t4e/Shaft> rdf:type owl:NamedIndividual ,
+                                                        <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                               <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> ;
+                                               <http://www.w3.org/2004/02/skos/core#prefLabel> "Schacht"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/SpatialCategory
+<https://twin4energy.example.org/ns/t4e/SpatialCategory> rdf:type owl:NamedIndividual ,
+                                                                  <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "SpatialCategory"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/SupplyUnit
+<https://twin4energy.example.org/ns/t4e/SupplyUnit> rdf:type owl:NamedIndividual ,
+                                                             <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                    <http://www.w3.org/2004/02/skos/core#prefLabel> "Versorgungseinheit"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Switchgear
+<https://twin4energy.example.org/ns/t4e/Switchgear> rdf:type owl:NamedIndividual ,
+                                                             <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                    <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                    <http://www.w3.org/2004/02/skos/core#prefLabel> "Schaltanlage"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/SystemCategory
+<https://twin4energy.example.org/ns/t4e/SystemCategory> rdf:type owl:NamedIndividual ,
+                                                                 <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                        <http://www.w3.org/2004/02/skos/core#prefLabel> "SystemCategory"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/ThresholdZone
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> rdf:type owl:NamedIndividual ,
+                                                                <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                       rdfs:label "Einsichtsstrecke"@de ;
+                                                       <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> ;
+                                                       <http://www.w3.org/2004/02/skos/core#prefLabel> "Einsichtsstrecke"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Transformer
+<https://twin4energy.example.org/ns/t4e/Transformer> rdf:type owl:NamedIndividual ,
+                                                              <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                     <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                     <http://www.w3.org/2004/02/skos/core#prefLabel> "Transformator"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/Transversal
+<https://twin4energy.example.org/ns/t4e/Transversal> rdf:type owl:NamedIndividual ,
+                                                              <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                     rdfs:label "Querlüftung"@de ;
+                                                     <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> ;
+                                                     <http://www.w3.org/2004/02/skos/core#prefLabel> "Querlüftung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/VentilationDamper
+<https://twin4energy.example.org/ns/t4e/VentilationDamper> rdf:type owl:NamedIndividual ,
+                                                                    <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                           <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> ;
+                                                           <http://www.w3.org/2004/02/skos/core#prefLabel> "Lüftungsklappe"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/VentilationMode
+<https://twin4energy.example.org/ns/t4e/VentilationMode> rdf:type owl:NamedIndividual ,
+                                                                  <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                         <http://www.w3.org/2004/02/skos/core#prefLabel> "VentilationMode"@en .
+
+
+###  https://twin4energy.example.org/ns/t4e/VentilationSystem
+<https://twin4energy.example.org/ns/t4e/VentilationSystem> rdf:type owl:NamedIndividual ,
+                                                                    <http://www.w3.org/2004/02/skos/core#Concept> ;
+                                                           <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> ;
+                                                           <http://www.w3.org/2004/02/skos/core#prefLabel> "Lüftung"@de .
+
+
+###  https://twin4energy.example.org/ns/t4e/ZoneType
+<https://twin4energy.example.org/ns/t4e/ZoneType> rdf:type owl:NamedIndividual ,
+                                                           <http://www.w3.org/2004/02/skos/core#ConceptScheme> ;
+                                                  <http://www.w3.org/2004/02/skos/core#prefLabel> "ZoneType"@en .
+
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

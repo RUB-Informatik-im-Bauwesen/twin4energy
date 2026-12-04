@@ -1,0 +1,2330 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<link rel="stylesheet" href="resources/primer.css" media="screen"/>
+<link rel="stylesheet" href="resources/rec.css" media="screen"/>
+<link rel="stylesheet" href="resources/extra.css" media="screen"/>
+<link rel="stylesheet" href="resources/owl.css" media="screen"/>
+<link rel="stylesheet" href="resources/dark.css" media="(prefers-color-scheme: dark)"/>
+<link rel="stylesheet" href="resources/light.css" media="(prefers-color-scheme: light)"/>
+<link rel="stylesheet" href="resources/slider.css" media="screen"/>
+<meta name="color-scheme" content="dark light">
+<script type="module" src="resources/dark-mode-toggle.mjs"></script><div class="darkmode">
+	<dark-mode-toggle class="slider"></dark-mode-toggle>
+</div>
+ <title>TWIN4Energy Tunnel Ontology</title>
+
+
+<!-- SCHEMA.ORG METADATA -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://twin4energy.example.org/ns/t4e/tunnel","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://twin4energy.example.org/ns/t4e/tunnel","name":"TWIN4Energy Tunnel Ontology", "headline":"Document describing the ontology https://twin4energy.example.org/ns/t4e/tunnel", "datePublished":"2026-12-04", "version":"1.0.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Markus König","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de"}], "contributor":[{"@type":"Person","name":"Philipp Hagedorn","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de"},{"@type":"Person","name":"Abdulaziz Baghdadi","url":"https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de"},{"@type":"Person","name":"Zuzan Azad","url":"https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de"},{"@type":"Person","name":"Götz Vollmann","url":"https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de"}]}</script>
+
+<script src="resources/jquery.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/marked@18.0.1/lib/marked.umd.min.js"></script> 
+<script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.14.0/+esm';mermaid.initialize({startOnLoad:false});window.mermaid=mermaid;</script> 
+    <script> 
+function scrollToHash() {
+  var h = location.hash;
+  if (!h || h.length < 2) return;
+  var id;
+  try { id = decodeURIComponent(h.slice(1)); } catch (e) { id = h.slice(1); }
+  var el = document.getElementById(id);
+  if (el) el.scrollIntoView();
+}
+function loadHash() {
+  jQuery(".markdown").each(function(el){jQuery(this).after(marked.parse(jQuery(this).text())).remove()});
+  if (typeof window.mermaid !== 'undefined') { window.mermaid.run({ querySelector: 'pre code.language-mermaid' }); }
+  loadTOC();
+  scrollToHash();
+  if (document.readyState === 'complete') { setTimeout(scrollToHash, 300); }
+  else { window.addEventListener('load', function(){ setTimeout(scrollToHash, 300); }); }
+}
+function loadTOC(){
+	//process toc dynamically
+	  var t='<h2>Table of contents</h2><ul>';i = 1;j=0;
+	  jQuery(".list").each(function(){
+		if(jQuery(this).is('h2')){
+			if(j>0){
+				t+='</ul>';
+				j=0;
+			}
+			t+= '<li>'+i+'. <a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+			i++;
+		}
+		if(jQuery(this).is('h3')){
+			if(j==0){
+				t+='<ul>';
+			}
+			j++;
+			t+= '<li>'+(i-1)+'.'+j+'. '+'<a href=#'+ jQuery(this).attr('id')+'>'+ jQuery(this).ignore("span").text()+'</a></li>';
+		}
+	  });
+	  t+='</ul>';
+	  $("#toc").html(t); 
+}
+$(function(){
+    loadHash();
+}); $.fn.ignore = function(sel){
+        return this.clone().find(sel||">*").remove().end();
+ }; 
+   </script> 
+  </head> 
+
+<body>
+<div class="container">
+<div class="head">
+<div style="float:right">language <a href="index-.html"><b></b></a> <a href="index-de.html"><b>de</b></a> <a href="index-en.html"><b>en</b></a> </div>
+<h1>TWIN4Energy Tunnel Ontology</h1>
+<h2>Release: 2026-12-04</h2>
+
+
+<dl>
+<dt>This version:</dt>
+<dd><a href="https://twin4energy.example.org/ns/t4e/version/1.0.0/tunnel">https://twin4energy.example.org/ns/t4e/version/1.0.0/tunnel</a></dd>
+<dt>Latest version:</dt>
+<dd><a href="https://twin4energy.example.org/ns/t4e/tunnel">https://twin4energy.example.org/ns/t4e/tunnel</a></dd>
+<dt>Revision:</dt>
+<dd>1.0.0</dd>
+<dt>Authors:</dt>
+<dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de">Markus König</a><a href="mailto:koenig@inf.bi.rub.de">&#9993;</a></dd>
+
+<dt>Contributors:</dt>
+<dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de">Philipp Hagedorn</a><a href="mailto:philipp.hagedorn-n6v@rub.de">&#9993;</a></dd><dd><a href="https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de">Abdulaziz Baghdadi</a><a href="mailto:abdulaziz.baghdadi@rub.de">&#9993;</a></dd><dd><a href="https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de">Zuzan Azad</a><a href="mailto:zuzan.azad@rub.de">&#9993;</a></dd><dd><a href="https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de">Götz Vollmann</a></dd>
+
+<dt>Source:</dt>
+<dd><a href="https://github.com/RUB-Informatik-im-Bauwesen/twin4energy">https://github.com/RUB-Informatik-im-Bauwesen/twin4energy</a></dd>
+
+<dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
+</dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
+<!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
+<dd>Markus König. TWIN4Energy Tunnel Ontology. Revision: 1.0.0. Retrieved from: https://twin4energy.example.org/ns/t4e/version/1.0.0/tunnel</dd>
+</dl>
+
+<hr/>
+</div>
+<div class="status">
+<div>
+<span>Ontology Specification Draft</span>
+</div>
+</div><div id="toc"></div>  
+
+<!--OVERVIEW SECTION-->
+    <div id="overview"><h2 id="overv" class="list">TWIN4Energy Tunnel Ontology: Overview <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<span class="markdown">
+This ontology has the following classes and properties.</span>
+<h4>Classes</h4>
+<ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ComponentType"
+         title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EnergyMeter"
+         title="https://twin4energy.example.org/ns/t4e/EnergyMeter">EnergyMeter</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup"
+         title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Fan" title="https://twin4energy.example.org/ns/t4e/Fan">Fan</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Luminaire" title="https://twin4energy.example.org/ns/t4e/Luminaire">Luminaire</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Portal" title="https://twin4energy.example.org/ns/t4e/Portal">Portal</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SpatialElement"
+         title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent"
+         title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem"
+         title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject"
+         title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a>
+   </li>
+</ul>
+<h4>Object Properties</h4><ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/startPosition"
+         title="https://twin4energy.example.org/ns/t4e/startPosition">Anfangsposition</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/outletVelocity"
+         title="https://twin4energy.example.org/ns/t4e/outletVelocity">Ausblasgeschwindigkeit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/azimuth" title="https://twin4energy.example.org/ns/t4e/azimuth">Azimut</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/locatedIn" title="https://twin4energy.example.org/ns/t4e/locatedIn">befindet sich in</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/pavementMaterial"
+         title="https://twin4energy.example.org/ns/t4e/pavementMaterial">Belagsmaterial</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/stationingReference"
+         title="https://twin4energy.example.org/ns/t4e/stationingReference">Bezugsröhre der Stationierung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/rotationalSpeed"
+         title="https://twin4energy.example.org/ns/t4e/rotationalSpeed">Drehzahl</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hasCategory"
+         title="https://twin4energy.example.org/ns/t4e/hasCategory">fachliche Kategorie</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem"
+         title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hasPart" title="https://twin4energy.example.org/ns/t4e/hasPart">hat Bestandteil</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hasMember" title="https://twin4energy.example.org/ns/t4e/hasMember">hat Mitglied</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/speedLimit"
+         title="https://twin4energy.example.org/ns/t4e/speedLimit">Höchstgeschwindigkeit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/annualSunshineDuration"
+         title="https://twin4energy.example.org/ns/t4e/annualSunshineDuration">Jährliche Sonnenscheindauer</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hasComponentType"
+         title="https://twin4energy.example.org/ns/t4e/hasComponentType">Komponententyp</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/impellerDiameter"
+         title="https://twin4energy.example.org/ns/t4e/impellerDiameter">Laufraddurchmesser</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue"
+         title="https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue">Leuchtdichtekoeffizient q0 mit Einheit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/length" title="https://twin4energy.example.org/ns/t4e/length">Länge</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/longitudinalPosition"
+         title="https://twin4energy.example.org/ns/t4e/longitudinalPosition">Längsposition</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ventilationMode"
+         title="https://twin4energy.example.org/ns/t4e/ventilationMode">Lüftungsprinzip</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/motorPower"
+         title="https://twin4energy.example.org/ns/t4e/motorPower">Motorleistung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/motorEfficiency"
+         title="https://twin4energy.example.org/ns/t4e/motorEfficiency">Motorwirkungsgrad</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/tiltAngle" title="https://twin4energy.example.org/ns/t4e/tiltAngle">Neigung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ratedPower"
+         title="https://twin4energy.example.org/ns/t4e/ratedPower">Nennleistung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/peakPower" title="https://twin4energy.example.org/ns/t4e/peakPower">PV-Spitzenleistung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/partOf" title="https://twin4energy.example.org/ns/t4e/partOf">Teil von</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hasFanType"
+         title="https://twin4energy.example.org/ns/t4e/hasFanType">Ventilatortyp</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/connectedTo"
+         title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo"
+         title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/serves" title="https://twin4energy.example.org/ns/t4e/serves">versorgt räumlich</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/volumeFlowRate"
+         title="https://twin4energy.example.org/ns/t4e/volumeFlowRate">Volumenstrom</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/endPosition"
+         title="https://twin4energy.example.org/ns/t4e/endPosition">Zone-Endposition</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/zoneType" title="https://twin4energy.example.org/ns/t4e/zoneType">Zonentyp</a>
+   </li>
+</ul>
+<h4>Data Properties</h4><ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/direction" title="https://twin4energy.example.org/ns/t4e/direction">Fahrtrichtung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/hazardClass"
+         title="https://twin4energy.example.org/ns/t4e/hazardClass">Gefährdungsklasse</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/kilometerReference"
+         title="https://twin4energy.example.org/ns/t4e/kilometerReference">Kilometerreferenz</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/code" title="https://twin4energy.example.org/ns/t4e/code">Kurzkennung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficient"
+         title="https://twin4energy.example.org/ns/t4e/luminanceCoefficient">Leuchtdichtekoeffizient q0</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/performanceRatio"
+         title="https://twin4energy.example.org/ns/t4e/performanceRatio">Performance Ratio</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/laneCount" title="https://twin4energy.example.org/ns/t4e/laneCount">Spurzahl</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/roadType" title="https://twin4energy.example.org/ns/t4e/roadType">Straßentyp</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/fanCount" title="https://twin4energy.example.org/ns/t4e/fanCount">Ventilatoranzahl</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/trafficType"
+         title="https://twin4energy.example.org/ns/t4e/trafficType">Verkehrsart</a>
+   </li>
+</ul>
+<h4>Named Individuals</h4><ul xmlns=""
+    xmlns:widoco="https://w3id.org/widoco/vocab#"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    class="hlist">
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Asphalt" title="https://twin4energy.example.org/ns/t4e/Asphalt">Asphalt</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Outside" title="https://twin4energy.example.org/ns/t4e/Outside">außen</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/AxialFan" title="https://twin4energy.example.org/ns/t4e/AxialFan">Axialventilator</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/BatteryStorage"
+         title="https://twin4energy.example.org/ns/t4e/BatteryStorage">Batteriespeicher</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/PavementSection"
+         title="https://twin4energy.example.org/ns/t4e/PavementSection">Belagsabschnitt</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/LightingSystem"
+         title="https://twin4energy.example.org/ns/t4e/LightingSystem">Beleuchtung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/LightingController"
+         title="https://twin4energy.example.org/ns/t4e/LightingController">Beleuchtungssteuergerät</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Concrete" title="https://twin4energy.example.org/ns/t4e/Concrete">Beton</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/FireDetector"
+         title="https://twin4energy.example.org/ns/t4e/FireDetector">Brandmelder</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory"
+         title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ThresholdZone"
+         title="https://twin4energy.example.org/ns/t4e/ThresholdZone">Einsichtsstrecke</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EnergySupplySystem"
+         title="https://twin4energy.example.org/ns/t4e/EnergySupplySystem">Energieversorgung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/PowerStation"
+         title="https://twin4energy.example.org/ns/t4e/PowerStation">Energieversorgungsstation</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SemiTransversal"
+         title="https://twin4energy.example.org/ns/t4e/SemiTransversal">Halbquerlüftung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Auxiliary"
+         title="https://twin4energy.example.org/ns/t4e/Auxiliary">Hilfsbauwerk</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/InteriorZone"
+         title="https://twin4energy.example.org/ns/t4e/InteriorZone">Innestrecke</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Cavity" title="https://twin4energy.example.org/ns/t4e/Cavity">Kaverne</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ControlStation"
+         title="https://twin4energy.example.org/ns/t4e/ControlStation">Leitstation</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ControlSystem"
+         title="https://twin4energy.example.org/ns/t4e/ControlSystem">Leittechnik</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/LightingGroup"
+         title="https://twin4energy.example.org/ns/t4e/LightingGroup">Leuchtengruppe</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/LuminaireType"
+         title="https://twin4energy.example.org/ns/t4e/LuminaireType">Leuchtentyp</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Longitudinal"
+         title="https://twin4energy.example.org/ns/t4e/Longitudinal">Längslüftung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/VentilationSystem"
+         title="https://twin4energy.example.org/ns/t4e/VentilationSystem">Lüftung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/VentilationDamper"
+         title="https://twin4energy.example.org/ns/t4e/VentilationDamper">Lüftungsklappe</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EmergencyExit"
+         title="https://twin4energy.example.org/ns/t4e/EmergencyExit">Notausgang</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EmergencyTelephone"
+         title="https://twin4energy.example.org/ns/t4e/EmergencyTelephone">Notruftelefon</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/PavementMaterial"
+         title="https://twin4energy.example.org/ns/t4e/PavementMaterial">PavementMaterial</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Photovoltaic"
+         title="https://twin4energy.example.org/ns/t4e/Photovoltaic">Photovoltaik</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Transversal"
+         title="https://twin4energy.example.org/ns/t4e/Transversal">Querlüftung</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Shaft" title="https://twin4energy.example.org/ns/t4e/Shaft">Schacht</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Switchgear"
+         title="https://twin4energy.example.org/ns/t4e/Switchgear">Schaltanlage</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SafetySystem"
+         title="https://twin4energy.example.org/ns/t4e/SafetySystem">Sicherheit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SafetyElement"
+         title="https://twin4energy.example.org/ns/t4e/SafetyElement">Sicherheitselement</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory"
+         title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Controller"
+         title="https://twin4energy.example.org/ns/t4e/Controller">Steuergerät</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/JetFan" title="https://twin4energy.example.org/ns/t4e/JetFan">Strahlventilator</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory"
+         title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Transformer"
+         title="https://twin4energy.example.org/ns/t4e/Transformer">Transformator</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/VentilationMode"
+         title="https://twin4energy.example.org/ns/t4e/VentilationMode">VentilationMode</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/FanType" title="https://twin4energy.example.org/ns/t4e/FanType">Ventilatortyp</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/SupplyUnit"
+         title="https://twin4energy.example.org/ns/t4e/SupplyUnit">Versorgungseinheit</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/Inverter" title="https://twin4energy.example.org/ns/t4e/Inverter">Wechselrichter</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/ZoneType" title="https://twin4energy.example.org/ns/t4e/ZoneType">ZoneType</a>
+   </li>
+   <li>
+      <a href="#https://twin4energy.example.org/ns/t4e/EnergyMeterType"
+         title="https://twin4energy.example.org/ns/t4e/EnergyMeterType">Zählertyp</a>
+   </li>
+</ul>
+<iframe src="webvowl/index.html"></iframe> 
+</div>
+   
+
+<!--CROSSREF SECTION-->
+   <div id="crossref"><h2 id="crossreference" class="list">Cross-reference for TWIN4Energy Tunnel Ontology classes, object properties and data properties <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+This section provides details for each class and property defined by TWIN4Energy Tunnel Ontology.
+<div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="classes">
+ <h3 id="classes-headline" class="list">Classes</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EnergyMeter" title="https://twin4energy.example.org/ns/t4e/EnergyMeter">EnergyMeter</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Fan" title="https://twin4energy.example.org/ns/t4e/Fan">Fan</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Luminaire" title="https://twin4energy.example.org/ns/t4e/Luminaire">Luminaire</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Portal" title="https://twin4energy.example.org/ns/t4e/Portal">Portal</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SpatialElement" title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ComponentType">
+  <h3>ComponentType<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ComponentType</p>
+  <dl class="description">
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/outletVelocity" title="https://twin4energy.example.org/ns/t4e/outletVelocity">Ausblasgeschwindigkeit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/rotationalSpeed" title="https://twin4energy.example.org/ns/t4e/rotationalSpeed">Drehzahl</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/impellerDiameter" title="https://twin4energy.example.org/ns/t4e/impellerDiameter">Laufraddurchmesser</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/motorPower" title="https://twin4energy.example.org/ns/t4e/motorPower">Motorleistung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/motorEfficiency" title="https://twin4energy.example.org/ns/t4e/motorEfficiency">Motorwirkungsgrad</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/performanceRatio" title="https://twin4energy.example.org/ns/t4e/performanceRatio">Performance Ratio</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/volumeFlowRate" title="https://twin4energy.example.org/ns/t4e/volumeFlowRate">Volumenstrom</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasCategory" title="https://twin4energy.example.org/ns/t4e/hasCategory">fachliche Kategorie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/hasComponentType" title="https://twin4energy.example.org/ns/t4e/hasComponentType">Komponententyp</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasFanType" title="https://twin4energy.example.org/ns/t4e/hasFanType">Ventilatortyp</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EnergyMeter">
+  <h3>EnergyMeter<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EnergyMeter</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EquipmentGroup">
+  <h3>EquipmentGroup<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EquipmentGroup</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/ratedPower" title="https://twin4energy.example.org/ns/t4e/ratedPower">Nennleistung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/fanCount" title="https://twin4energy.example.org/ns/t4e/fanCount">Ventilatoranzahl</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem" title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasMember" title="https://twin4energy.example.org/ns/t4e/hasMember">hat Mitglied</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Fan">
+  <h3>Fan<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Fan</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/hasFanType" title="https://twin4energy.example.org/ns/t4e/hasFanType">Ventilatortyp</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Luminaire">
+  <h3>Luminaire<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Luminaire</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Portal">
+  <h3>Portal<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Portal</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/annualSunshineDuration" title="https://twin4energy.example.org/ns/t4e/annualSunshineDuration">Jährliche Sonnenscheindauer</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/kilometerReference" title="https://twin4energy.example.org/ns/t4e/kilometerReference">Kilometerreferenz</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/PvPlant">
+  <h3>PvPlant<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/PvPlant</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/azimuth" title="https://twin4energy.example.org/ns/t4e/azimuth">Azimut</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/tiltAngle" title="https://twin4energy.example.org/ns/t4e/tiltAngle">Neigung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/peakPower" title="https://twin4energy.example.org/ns/t4e/peakPower">PV-Spitzenleistung</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Roadway">
+  <h3>Roadway<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Roadway</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/startPosition" title="https://twin4energy.example.org/ns/t4e/startPosition">Anfangsposition</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/pavementMaterial" title="https://twin4energy.example.org/ns/t4e/pavementMaterial">Belagsmaterial</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficient" title="https://twin4energy.example.org/ns/t4e/luminanceCoefficient">Leuchtdichtekoeffizient q0</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue" title="https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue">Leuchtdichtekoeffizient q0 mit Einheit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/endPosition" title="https://twin4energy.example.org/ns/t4e/endPosition">Zone-Endposition</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SpatialElement">
+  <h3>SpatialElement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SpatialElement</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has sub-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/serves" title="https://twin4energy.example.org/ns/t4e/serves">versorgt räumlich</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/TechnicalComponent">
+  <h3>TechnicalComponent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/TechnicalComponent</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has sub-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/EnergyMeter" title="https://twin4energy.example.org/ns/t4e/EnergyMeter">EnergyMeter</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Fan" title="https://twin4energy.example.org/ns/t4e/Fan">Fan</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Luminaire" title="https://twin4energy.example.org/ns/t4e/Luminaire">Luminaire</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/hasComponentType" title="https://twin4energy.example.org/ns/t4e/hasComponentType">Komponententyp</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/ratedPower" title="https://twin4energy.example.org/ns/t4e/ratedPower">Nennleistung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem" title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/hasMember" title="https://twin4energy.example.org/ns/t4e/hasMember">hat Mitglied</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/TechnicalSystem">
+  <h3>TechnicalSystem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/TechnicalSystem</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has sub-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/ventilationMode" title="https://twin4energy.example.org/ns/t4e/ventilationMode">Lüftungsprinzip</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/ratedPower" title="https://twin4energy.example.org/ns/t4e/ratedPower">Nennleistung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem" title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/serves" title="https://twin4energy.example.org/ns/t4e/serves">versorgt räumlich</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem" title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Tube">
+  <h3>Tube<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Tube</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/SpatialElement" title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/direction" title="https://twin4energy.example.org/ns/t4e/direction">Fahrtrichtung</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/speedLimit" title="https://twin4energy.example.org/ns/t4e/speedLimit">Höchstgeschwindigkeit</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/laneCount" title="https://twin4energy.example.org/ns/t4e/laneCount">Spurzahl</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/stationingReference" title="https://twin4energy.example.org/ns/t4e/stationingReference">Bezugsröhre der Stationierung</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Tunnel">
+  <h3>Tunnel<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Tunnel</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/hazardClass" title="https://twin4energy.example.org/ns/t4e/hazardClass">Gefährdungsklasse</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/roadType" title="https://twin4energy.example.org/ns/t4e/roadType">Straßentyp</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/trafficType" title="https://twin4energy.example.org/ns/t4e/trafficType">Verkehrsart</a> <sup class="type-dp" title="data property">dp</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/TunnelObject">
+  <h3>TunnelObject<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/TunnelObject</p>
+  <dl class="description">
+   <dt>has sub-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Portal" title="https://twin4energy.example.org/ns/t4e/Portal">Portal</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/SpatialElement" title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>, <a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/stationingReference" title="https://twin4energy.example.org/ns/t4e/stationingReference">Bezugsröhre der Stationierung</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/code" title="https://twin4energy.example.org/ns/t4e/code">Kurzkennung</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#https://twin4energy.example.org/ns/t4e/length" title="https://twin4energy.example.org/ns/t4e/length">Länge</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/longitudinalPosition" title="https://twin4energy.example.org/ns/t4e/longitudinalPosition">Längsposition</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/partOf" title="https://twin4energy.example.org/ns/t4e/partOf">Teil von</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/locatedIn" title="https://twin4energy.example.org/ns/t4e/locatedIn">befindet sich in</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasCategory" title="https://twin4energy.example.org/ns/t4e/hasCategory">fachliche Kategorie</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasPart" title="https://twin4energy.example.org/ns/t4e/hasPart">hat Bestandteil</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+   <dt>is in range of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/partOf" title="https://twin4energy.example.org/ns/t4e/partOf">Teil von</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/locatedIn" title="https://twin4energy.example.org/ns/t4e/locatedIn">befindet sich in</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/hasPart" title="https://twin4energy.example.org/ns/t4e/hasPart">hat Bestandteil</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Zone">
+  <h3>Zone<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Zone</p>
+  <dl class="description">
+   <dt>has super-classes</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/SpatialElement" title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>is in domain of</dt>
+   <dd>
+    <a href="#https://twin4energy.example.org/ns/t4e/startPosition" title="https://twin4energy.example.org/ns/t4e/startPosition">Anfangsposition</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/endPosition" title="https://twin4energy.example.org/ns/t4e/endPosition">Zone-Endposition</a> <sup class="type-op" title="object property">op</sup>, <a href="#https://twin4energy.example.org/ns/t4e/zoneType" title="https://twin4energy.example.org/ns/t4e/zoneType">Zonentyp</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+</div><div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="objectproperties">
+ <h3 id="properties" class="list">Object Properties</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e/startPosition" title="https://twin4energy.example.org/ns/t4e/startPosition">Anfangsposition</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/outletVelocity" title="https://twin4energy.example.org/ns/t4e/outletVelocity">Ausblasgeschwindigkeit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/azimuth" title="https://twin4energy.example.org/ns/t4e/azimuth">Azimut</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/locatedIn" title="https://twin4energy.example.org/ns/t4e/locatedIn">befindet sich in</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/pavementMaterial" title="https://twin4energy.example.org/ns/t4e/pavementMaterial">Belagsmaterial</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/stationingReference" title="https://twin4energy.example.org/ns/t4e/stationingReference">Bezugsröhre der Stationierung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/rotationalSpeed" title="https://twin4energy.example.org/ns/t4e/rotationalSpeed">Drehzahl</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hasCategory" title="https://twin4energy.example.org/ns/t4e/hasCategory">fachliche Kategorie</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/belongsToSystem" title="https://twin4energy.example.org/ns/t4e/belongsToSystem">gehört zu System</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hasPart" title="https://twin4energy.example.org/ns/t4e/hasPart">hat Bestandteil</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hasMember" title="https://twin4energy.example.org/ns/t4e/hasMember">hat Mitglied</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/speedLimit" title="https://twin4energy.example.org/ns/t4e/speedLimit">Höchstgeschwindigkeit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/annualSunshineDuration" title="https://twin4energy.example.org/ns/t4e/annualSunshineDuration">Jährliche Sonnenscheindauer</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hasComponentType" title="https://twin4energy.example.org/ns/t4e/hasComponentType">Komponententyp</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/impellerDiameter" title="https://twin4energy.example.org/ns/t4e/impellerDiameter">Laufraddurchmesser</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue" title="https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue">Leuchtdichtekoeffizient q0 mit Einheit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/length" title="https://twin4energy.example.org/ns/t4e/length">Länge</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/longitudinalPosition" title="https://twin4energy.example.org/ns/t4e/longitudinalPosition">Längsposition</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ventilationMode" title="https://twin4energy.example.org/ns/t4e/ventilationMode">Lüftungsprinzip</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/motorPower" title="https://twin4energy.example.org/ns/t4e/motorPower">Motorleistung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/motorEfficiency" title="https://twin4energy.example.org/ns/t4e/motorEfficiency">Motorwirkungsgrad</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/tiltAngle" title="https://twin4energy.example.org/ns/t4e/tiltAngle">Neigung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ratedPower" title="https://twin4energy.example.org/ns/t4e/ratedPower">Nennleistung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/peakPower" title="https://twin4energy.example.org/ns/t4e/peakPower">PV-Spitzenleistung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/controls" title="https://twin4energy.example.org/ns/t4e/controls">steuert</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/partOf" title="https://twin4energy.example.org/ns/t4e/partOf">Teil von</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hasFanType" title="https://twin4energy.example.org/ns/t4e/hasFanType">Ventilatortyp</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/connectedTo" title="https://twin4energy.example.org/ns/t4e/connectedTo">verbunden mit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/suppliesEnergyTo" title="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">versorgt mit Energie</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/serves" title="https://twin4energy.example.org/ns/t4e/serves">versorgt räumlich</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/volumeFlowRate" title="https://twin4energy.example.org/ns/t4e/volumeFlowRate">Volumenstrom</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/endPosition" title="https://twin4energy.example.org/ns/t4e/endPosition">Zone-Endposition</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/zoneType" title="https://twin4energy.example.org/ns/t4e/zoneType">Zonentyp</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/startPosition">
+  <h3>Anfangsposition<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/startPosition</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/outletVelocity">
+  <h3>Ausblasgeschwindigkeit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/outletVelocity</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/azimuth">
+  <h3>Azimut<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/azimuth</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/locatedIn">
+  <h3>befindet sich in<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/locatedIn</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/pavementMaterial">
+  <h3>Belagsmaterial<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/pavementMaterial</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/stationingReference">
+  <h3>Bezugsröhre der Stationierung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/stationingReference</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/rotationalSpeed">
+  <h3>Drehzahl<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/rotationalSpeed</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hasCategory">
+  <h3>fachliche Kategorie<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hasCategory</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/belongsToSystem">
+  <h3>gehört zu System<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/belongsToSystem</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hasPart">
+  <h3>hat Bestandteil<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hasPart</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>is inverse of</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/partOf" title="https://twin4energy.example.org/ns/t4e/partOf">Teil von</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hasMember">
+  <h3>hat Mitglied<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hasMember</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/speedLimit">
+  <h3>Höchstgeschwindigkeit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/speedLimit</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/annualSunshineDuration">
+  <h3>Jährliche Sonnenscheindauer<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/annualSunshineDuration</p>
+  <div class="comment">
+   <span class="markdown">Bezugsjahr und Herkunft am Ergebniswert dokumentieren.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Portal" title="https://twin4energy.example.org/ns/t4e/Portal">Portal</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hasComponentType">
+  <h3>Komponententyp<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hasComponentType</p>
+  <div class="description">
+   <dl>
+    <dt>has sub-properties</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/hasFanType" title="https://twin4energy.example.org/ns/t4e/hasFanType">Ventilatortyp</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/impellerDiameter">
+  <h3>Laufraddurchmesser<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/impellerDiameter</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue">
+  <h3>Leuchtdichtekoeffizient q0 mit Einheit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/length">
+  <h3>Länge<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/length</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/longitudinalPosition">
+  <h3>Längsposition<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/longitudinalPosition</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ventilationMode">
+  <h3>Lüftungsprinzip<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ventilationMode</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/motorPower">
+  <h3>Motorleistung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/motorPower</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/motorEfficiency">
+  <h3>Motorwirkungsgrad<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/motorEfficiency</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/tiltAngle">
+  <h3>Neigung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/tiltAngle</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ratedPower">
+  <h3>Nennleistung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ratedPower</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/peakPower">
+  <h3>PV-Spitzenleistung<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/peakPower</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/PvPlant" title="https://twin4energy.example.org/ns/t4e/PvPlant">PvPlant</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/controls">
+  <h3>steuert<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/controls</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/partOf">
+  <h3>Teil von<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/partOf</p>
+  <div class="description">
+   <p><strong>has characteristics: </strong> transitive</p>
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>is inverse of</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/hasPart" title="https://twin4energy.example.org/ns/t4e/hasPart">hat Bestandteil</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hasFanType">
+  <h3>Ventilatortyp<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hasFanType</p>
+  <div class="description">
+   <dl>
+    <dt>has super-properties</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/hasComponentType" title="https://twin4energy.example.org/ns/t4e/hasComponentType">Komponententyp</a> <sup class="type-op" title="object property">op</sup>
+    </dd>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Fan" title="https://twin4energy.example.org/ns/t4e/Fan">Fan</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/connectedTo">
+  <h3>verbunden mit<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/connectedTo</p>
+  <div class="description">
+   <p><strong>has characteristics: </strong> symmetric</p>
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/suppliesEnergyTo">
+  <h3>versorgt mit Energie<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/suppliesEnergyTo</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalComponent" title="https://twin4energy.example.org/ns/t4e/TechnicalComponent">TechnicalComponent</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/serves">
+  <h3>versorgt räumlich<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/serves</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TechnicalSystem" title="https://twin4energy.example.org/ns/t4e/TechnicalSystem">TechnicalSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/SpatialElement" title="https://twin4energy.example.org/ns/t4e/SpatialElement">SpatialElement</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/volumeFlowRate">
+  <h3>Volumenstrom<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/volumeFlowRate</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/endPosition">
+  <h3>Zone-Endposition<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/endPosition</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup> <span class="logic">or</span> <a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://qudt.org/schema/qudt/QuantityValue" target="_blank" title="http://qudt.org/schema/qudt/QuantityValue">Quantity Value</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/zoneType">
+  <h3>Zonentyp<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/zoneType</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Zone" title="https://twin4energy.example.org/ns/t4e/Zone">Zone</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="dataproperties">
+ <h3 id="dataproperties-headline" class="list">Data Properties</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e/direction" title="https://twin4energy.example.org/ns/t4e/direction">Fahrtrichtung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/hazardClass" title="https://twin4energy.example.org/ns/t4e/hazardClass">Gefährdungsklasse</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/kilometerReference" title="https://twin4energy.example.org/ns/t4e/kilometerReference">Kilometerreferenz</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/code" title="https://twin4energy.example.org/ns/t4e/code">Kurzkennung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/luminanceCoefficient" title="https://twin4energy.example.org/ns/t4e/luminanceCoefficient">Leuchtdichtekoeffizient q0</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/performanceRatio" title="https://twin4energy.example.org/ns/t4e/performanceRatio">Performance Ratio</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/laneCount" title="https://twin4energy.example.org/ns/t4e/laneCount">Spurzahl</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/roadType" title="https://twin4energy.example.org/ns/t4e/roadType">Straßentyp</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/fanCount" title="https://twin4energy.example.org/ns/t4e/fanCount">Ventilatoranzahl</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/trafficType" title="https://twin4energy.example.org/ns/t4e/trafficType">Verkehrsart</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/direction">
+  <h3>Fahrtrichtung<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/direction</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/hazardClass">
+  <h3>Gefährdungsklasse<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/hazardClass</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/kilometerReference">
+  <h3>Kilometerreferenz<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/kilometerReference</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Portal" title="https://twin4energy.example.org/ns/t4e/Portal">Portal</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/code">
+  <h3>Kurzkennung<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/code</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/TunnelObject" title="https://twin4energy.example.org/ns/t4e/TunnelObject">TunnelObject</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/luminanceCoefficient">
+  <h3>Leuchtdichtekoeffizient q0<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/luminanceCoefficient</p>
+  <div class="comment">
+   <span class="markdown">Bestandswert; Einheit vor Migration verifizieren. Für neue Daten luminanceCoefficientValue verwenden.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Roadway" title="https://twin4energy.example.org/ns/t4e/Roadway">Roadway</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/performanceRatio">
+  <h3>Performance Ratio<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/performanceRatio</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/ComponentType" title="https://twin4energy.example.org/ns/t4e/ComponentType">ComponentType</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#decimal" target="_blank" title="http://www.w3.org/2001/XMLSchema#decimal">decimal</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/laneCount">
+  <h3>Spurzahl<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/laneCount</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tube" title="https://twin4energy.example.org/ns/t4e/Tube">Tube</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/roadType">
+  <h3>Straßentyp<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/roadType</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/fanCount">
+  <h3>Ventilatoranzahl<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/fanCount</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/EquipmentGroup" title="https://twin4energy.example.org/ns/t4e/EquipmentGroup">EquipmentGroup</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/trafficType">
+  <h3>Verkehrsart<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/trafficType</p>
+  <div class="description">
+   <dl>
+    <dt>has domain</dt>
+    <dd>
+     <a href="#https://twin4energy.example.org/ns/t4e/Tunnel" title="https://twin4energy.example.org/ns/t4e/Tunnel">Tunnel</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>has range</dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#string" target="_blank" title="http://www.w3.org/2001/XMLSchema#string">string</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+</div><div xmlns="" xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="namedindividuals">
+ <h3 id="namedindividuals" class="list">Named Individuals</h3>
+ <ul class="hlist">
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Asphalt" title="https://twin4energy.example.org/ns/t4e/Asphalt">Asphalt</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Outside" title="https://twin4energy.example.org/ns/t4e/Outside">außen</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/AxialFan" title="https://twin4energy.example.org/ns/t4e/AxialFan">Axialventilator</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/BatteryStorage" title="https://twin4energy.example.org/ns/t4e/BatteryStorage">Batteriespeicher</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/PavementSection" title="https://twin4energy.example.org/ns/t4e/PavementSection">Belagsabschnitt</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/LightingSystem" title="https://twin4energy.example.org/ns/t4e/LightingSystem">Beleuchtung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/LightingController" title="https://twin4energy.example.org/ns/t4e/LightingController">Beleuchtungssteuergerät</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Concrete" title="https://twin4energy.example.org/ns/t4e/Concrete">Beton</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/FireDetector" title="https://twin4energy.example.org/ns/t4e/FireDetector">Brandmelder</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ThresholdZone" title="https://twin4energy.example.org/ns/t4e/ThresholdZone">Einsichtsstrecke</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EnergySupplySystem" title="https://twin4energy.example.org/ns/t4e/EnergySupplySystem">Energieversorgung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/PowerStation" title="https://twin4energy.example.org/ns/t4e/PowerStation">Energieversorgungsstation</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SemiTransversal" title="https://twin4energy.example.org/ns/t4e/SemiTransversal">Halbquerlüftung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Auxiliary" title="https://twin4energy.example.org/ns/t4e/Auxiliary">Hilfsbauwerk</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/InteriorZone" title="https://twin4energy.example.org/ns/t4e/InteriorZone">Innestrecke</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Cavity" title="https://twin4energy.example.org/ns/t4e/Cavity">Kaverne</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ControlStation" title="https://twin4energy.example.org/ns/t4e/ControlStation">Leitstation</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ControlSystem" title="https://twin4energy.example.org/ns/t4e/ControlSystem">Leittechnik</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/LightingGroup" title="https://twin4energy.example.org/ns/t4e/LightingGroup">Leuchtengruppe</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/LuminaireType" title="https://twin4energy.example.org/ns/t4e/LuminaireType">Leuchtentyp</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Longitudinal" title="https://twin4energy.example.org/ns/t4e/Longitudinal">Längslüftung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/VentilationSystem" title="https://twin4energy.example.org/ns/t4e/VentilationSystem">Lüftung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/VentilationDamper" title="https://twin4energy.example.org/ns/t4e/VentilationDamper">Lüftungsklappe</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EmergencyExit" title="https://twin4energy.example.org/ns/t4e/EmergencyExit">Notausgang</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EmergencyTelephone" title="https://twin4energy.example.org/ns/t4e/EmergencyTelephone">Notruftelefon</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/PavementMaterial" title="https://twin4energy.example.org/ns/t4e/PavementMaterial">PavementMaterial</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Photovoltaic" title="https://twin4energy.example.org/ns/t4e/Photovoltaic">Photovoltaik</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Transversal" title="https://twin4energy.example.org/ns/t4e/Transversal">Querlüftung</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Shaft" title="https://twin4energy.example.org/ns/t4e/Shaft">Schacht</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Switchgear" title="https://twin4energy.example.org/ns/t4e/Switchgear">Schaltanlage</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SafetySystem" title="https://twin4energy.example.org/ns/t4e/SafetySystem">Sicherheit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SafetyElement" title="https://twin4energy.example.org/ns/t4e/SafetyElement">Sicherheitselement</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Controller" title="https://twin4energy.example.org/ns/t4e/Controller">Steuergerät</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/JetFan" title="https://twin4energy.example.org/ns/t4e/JetFan">Strahlventilator</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Transformer" title="https://twin4energy.example.org/ns/t4e/Transformer">Transformator</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/VentilationMode" title="https://twin4energy.example.org/ns/t4e/VentilationMode">VentilationMode</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/FanType" title="https://twin4energy.example.org/ns/t4e/FanType">Ventilatortyp</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/SupplyUnit" title="https://twin4energy.example.org/ns/t4e/SupplyUnit">Versorgungseinheit</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/Inverter" title="https://twin4energy.example.org/ns/t4e/Inverter">Wechselrichter</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/ZoneType" title="https://twin4energy.example.org/ns/t4e/ZoneType">ZoneType</a></li>
+  <li><a href="#https://twin4energy.example.org/ns/t4e/EnergyMeterType" title="https://twin4energy.example.org/ns/t4e/EnergyMeterType">Zählertyp</a></li>
+ </ul>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Asphalt">
+  <h3>Asphalt<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Asphalt</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/PavementMaterial" title="https://twin4energy.example.org/ns/t4e/PavementMaterial">PavementMaterial</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Asphalt"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Outside">
+  <h3>außen<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Outside</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ZoneType" title="https://twin4energy.example.org/ns/t4e/ZoneType">ZoneType</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"außen"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/AxialFan">
+  <h3>Axialventilator<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/AxialFan</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Axialventilator"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/BatteryStorage">
+  <h3>Batteriespeicher<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/BatteryStorage</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Batteriespeicher"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/PavementSection">
+  <h3>Belagsabschnitt<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/PavementSection</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Belagsabschnitt"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/LightingSystem">
+  <h3>Beleuchtung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/LightingSystem</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Beleuchtung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/LightingController">
+  <h3>Beleuchtungssteuergerät<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/LightingController</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Beleuchtungssteuergerät"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Concrete">
+  <h3>Beton<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Concrete</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/PavementMaterial" title="https://twin4energy.example.org/ns/t4e/PavementMaterial">PavementMaterial</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Beton"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/FireDetector">
+  <h3>Brandmelder<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/FireDetector</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Brandmelder"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ComponentCategory">
+  <h3>ComponentCategory<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ComponentCategory</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"ComponentCategory"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ThresholdZone">
+  <h3>Einsichtsstrecke<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ThresholdZone</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ZoneType" title="https://twin4energy.example.org/ns/t4e/ZoneType">ZoneType</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Einsichtsstrecke"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EnergySupplySystem">
+  <h3>Energieversorgung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EnergySupplySystem</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Energieversorgung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/PowerStation">
+  <h3>Energieversorgungsstation<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/PowerStation</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Energieversorgungsstation"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SemiTransversal">
+  <h3>Halbquerlüftung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SemiTransversal</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/VentilationMode" title="https://twin4energy.example.org/ns/t4e/VentilationMode">VentilationMode</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Halbquerlüftung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Auxiliary">
+  <h3>Hilfsbauwerk<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Auxiliary</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Hilfsbauwerk"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/InteriorZone">
+  <h3>Innestrecke<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/InteriorZone</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ZoneType" title="https://twin4energy.example.org/ns/t4e/ZoneType">ZoneType</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Innestrecke"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Cavity">
+  <h3>Kaverne<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Cavity</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Kaverne"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ControlStation">
+  <h3>Leitstation<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ControlStation</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Leitstation"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ControlSystem">
+  <h3>Leittechnik<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ControlSystem</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Leittechnik"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/LightingGroup">
+  <h3>Leuchtengruppe<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/LightingGroup</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Leuchtengruppe"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/LuminaireType">
+  <h3>Leuchtentyp<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/LuminaireType</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Leuchtentyp"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Longitudinal">
+  <h3>Längslüftung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Longitudinal</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/VentilationMode" title="https://twin4energy.example.org/ns/t4e/VentilationMode">VentilationMode</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Längslüftung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/VentilationSystem">
+  <h3>Lüftung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/VentilationSystem</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Lüftung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/VentilationDamper">
+  <h3>Lüftungsklappe<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/VentilationDamper</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Lüftungsklappe"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EmergencyExit">
+  <h3>Notausgang<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EmergencyExit</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Notausgang"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EmergencyTelephone">
+  <h3>Notruftelefon<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EmergencyTelephone</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Notruftelefon"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/PavementMaterial">
+  <h3>PavementMaterial<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/PavementMaterial</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"PavementMaterial"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Photovoltaic">
+  <h3>Photovoltaik<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Photovoltaic</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Photovoltaik"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Transversal">
+  <h3>Querlüftung<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Transversal</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/VentilationMode" title="https://twin4energy.example.org/ns/t4e/VentilationMode">VentilationMode</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Querlüftung"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Shaft">
+  <h3>Schacht<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Shaft</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SpatialCategory" title="https://twin4energy.example.org/ns/t4e/SpatialCategory">SpatialCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Schacht"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Switchgear">
+  <h3>Schaltanlage<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Switchgear</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Schaltanlage"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SafetySystem">
+  <h3>Sicherheit<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SafetySystem</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/SystemCategory" title="https://twin4energy.example.org/ns/t4e/SystemCategory">SystemCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Sicherheit"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SafetyElement">
+  <h3>Sicherheitselement<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SafetyElement</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Sicherheitselement"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SpatialCategory">
+  <h3>SpatialCategory<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SpatialCategory</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"SpatialCategory"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Controller">
+  <h3>Steuergerät<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Controller</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Steuergerät"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/JetFan">
+  <h3>Strahlventilator<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/JetFan</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Strahlventilator"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SystemCategory">
+  <h3>SystemCategory<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SystemCategory</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"SystemCategory"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Transformer">
+  <h3>Transformator<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Transformer</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Transformator"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/VentilationMode">
+  <h3>VentilationMode<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/VentilationMode</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"VentilationMode"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/FanType">
+  <h3>Ventilatortyp<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/FanType</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Ventilatortyp"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/SupplyUnit">
+  <h3>Versorgungseinheit<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/SupplyUnit</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Versorgungseinheit"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/Inverter">
+  <h3>Wechselrichter<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/Inverter</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Wechselrichter"@de</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/ZoneType">
+  <h3>ZoneType<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/ZoneType</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#ConceptScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#ConceptScheme">Concept Scheme</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"ZoneType"@en</span>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="https://twin4energy.example.org/ns/t4e/EnergyMeterType">
+  <h3>Zählertyp<sup class="type-ni" title="named individual">ni</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#namedindividuals">Named Individual ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://twin4energy.example.org/ns/t4e/EnergyMeterType</p>
+  <dl class="description">
+   <dt>belongs to</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#Concept" target="_blank" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>has facts</dt>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#inScheme" target="_blank" title="http://www.w3.org/2004/02/skos/core#inScheme">in Scheme</a> <sup class="type-ap" title="annotation property">ap</sup> <a href="#https://twin4energy.example.org/ns/t4e/ComponentCategory" title="https://twin4energy.example.org/ns/t4e/ComponentCategory">ComponentCategory</a> <sup class="type-ni" title="named individual">ni</sup>
+   </dd>
+   <dd>
+    <a href="http://www.w3.org/2004/02/skos/core#prefLabel" target="_blank" title="http://www.w3.org/2004/02/skos/core#prefLabel">pref Label</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"Zählertyp"@de</span>
+   </dd>
+  </dl>
+ </div>
+</div><div id="legend">
+<h2>Legend <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<div   class="entity">
+<sup class="type-c" title="Classes">c</sup>: Classes <br/>
+<sup class="type-op" title="Object Properties">op</sup>: Object Properties <br/>
+<sup class="type-dp" title="Data Properties">dp</sup>: Data Properties <br/>
+<sup class="type-ni" title="Named Individuals">ni</sup>: Named Individuals <br/>
+</div>
+</div>
+</div>
+<div id="acknowledgments">
+<h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
+<p>
+The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
+</div>
+
+
+</div>
+</body>
+</html>

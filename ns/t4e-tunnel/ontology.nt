@@ -1,0 +1,892 @@
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2002/07/owl#versionIRI> <https://twin4energy.example.org/ns/t4e/version/1.0.0/tunnel> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2002/07/owl#imports> <http://qudt.org/2.1/schema/qudt> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/contributor> _:genid1 .
+_:genid1 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/philipp_hagedorn.html.de> .
+_:genid1 <https://schema.org/name> "Philipp Hagedorn" .
+_:genid1 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid1 <https://schema.org/identifier> <https://orcid.org/0000-0002-6249-243X> .
+_:genid1 <https://schema.org/email> <mailto:philipp.hagedorn-n6v@rub.de> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://schema.org/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/contributor> _:genid2 .
+_:genid2 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/abdulaziz_baghdadi.html.de> .
+_:genid2 <https://schema.org/name> "Abdulaziz Baghdadi" .
+_:genid2 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid2 <https://schema.org/identifier> <https://orcid.org/0009-0004-9993-8265> .
+_:genid2 <https://schema.org/email> <mailto:abdulaziz.baghdadi@rub.de> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/contributor> _:genid3 .
+_:genid3 <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/azad.html.de> .
+_:genid3 <https://schema.org/name> "Zuzan Azad" .
+_:genid3 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid3 <https://schema.org/email> <mailto:zuzan.azad@rub.de> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/contributor> _:genid4 .
+_:genid4 <https://schema.org/url> <https://www.tlb.ruhr-uni-bochum.de/tlb/team/vollmann.html.de> .
+_:genid4 <https://schema.org/name> "Götz Vollmann" .
+_:genid4 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/created> "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/creator> _:genid5 .
+_:genid5 <https://schema.org/url> <https://www.inf.bi.ruhr-uni-bochum.de/iib/lehrstuhl/mitarbeiter/markus_koenig.html.de> .
+_:genid5 <https://schema.org/name> "Markus König" .
+_:genid5 <https://schema.org/memberOf> <https://www.ruhr-uni-bochum.de/> .
+_:genid5 <https://schema.org/identifier> <https://orcid.org/0000-0002-2729-7743> .
+_:genid5 <https://schema.org/email> <mailto:koenig@inf.bi.rub.de> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/language> <http://id.loc.gov/vocabulary/iso639-1/de> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/language> <http://id.loc.gov/vocabulary/iso639-1/en> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/source> "https://github.com/RUB-Informatik-im-Bauwesen/twin4energy"^^<http://www.w3.org/2001/XMLSchema#anyURI> .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/title> "TWIN4Energy Tunnel Ontology"@en .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/dc/terms/title> "TWIN4Energy-Tunnelontologie"@de .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://purl.org/vocab/vann/preferredNamespacePrefix> "t4e" .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2000/01/rdf-schema#comment> "Die Ontologie beschreibt Straßentunnel, ihre bauliche Gliederung und ihre betriebstechnischen Anlagen als Grundlage für das Energiemanagement."@de .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2000/01/rdf-schema#comment> "The ontology describes road tunnels, their physical layout, and their operational systems to support energy management."@en .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2000/01/rdf-schema#label> "TWIN4Energy Tunnel Ontology"@en .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2000/01/rdf-schema#label> "TWIN4Energy-Tunnelontologie"@de .
+<https://twin4energy.example.org/ns/t4e/tunnel> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/contributor
+<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/language
+<http://purl.org/dc/terms/language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#inScheme
+<http://www.w3.org/2004/02/skos/core#inScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2004/02/skos/core#prefLabel
+<http://www.w3.org/2004/02/skos/core#prefLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/email
+<https://schema.org/email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/identifier
+<https://schema.org/identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/memberOf
+<https://schema.org/memberOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/name
+<https://schema.org/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://schema.org/url
+<https://schema.org/url> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# https://twin4energy.example.org/ns/t4e/annualSunshineDuration
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Portal> .
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<http://qudt.org/schema/qudt/QuantityValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> <http://www.w3.org/2000/01/rdf-schema#comment> "Bezugsjahr und Herkunft am Ergebniswert dokumentieren."@de .
+<https://twin4energy.example.org/ns/t4e/annualSunshineDuration> <http://www.w3.org/2000/01/rdf-schema#label> "Jährliche Sonnenscheindauer"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/azimuth
+<https://twin4energy.example.org/ns/t4e/azimuth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/azimuth> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/PvPlant> .
+<https://twin4energy.example.org/ns/t4e/azimuth> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/azimuth> <http://www.w3.org/2000/01/rdf-schema#label> "Azimut"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/belongsToSystem
+<https://twin4energy.example.org/ns/t4e/belongsToSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/belongsToSystem> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid6 .
+_:genid6 <http://www.w3.org/2002/07/owl#unionOf> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/belongsToSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+<https://twin4energy.example.org/ns/t4e/belongsToSystem> <http://www.w3.org/2000/01/rdf-schema#label> "gehört zu System"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/connectedTo
+<https://twin4energy.example.org/ns/t4e/connectedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/connectedTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#SymmetricProperty> .
+<https://twin4energy.example.org/ns/t4e/connectedTo> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid10 .
+_:genid10 <http://www.w3.org/2002/07/owl#unionOf> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid11 .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/connectedTo> <http://www.w3.org/2000/01/rdf-schema#range> _:genid14 .
+_:genid14 <http://www.w3.org/2002/07/owl#unionOf> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/connectedTo> <http://www.w3.org/2000/01/rdf-schema#label> "verbunden mit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/controls
+<https://twin4energy.example.org/ns/t4e/controls> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/controls> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid18 .
+_:genid18 <http://www.w3.org/2002/07/owl#unionOf> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/controls> <http://www.w3.org/2000/01/rdf-schema#range> _:genid22 .
+_:genid22 <http://www.w3.org/2002/07/owl#unionOf> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/controls> <http://www.w3.org/2000/01/rdf-schema#label> "steuert"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/endPosition
+<https://twin4energy.example.org/ns/t4e/endPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/endPosition> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid26 .
+_:genid26 <http://www.w3.org/2002/07/owl#unionOf> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid27 .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/Zone> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/Roadway> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/endPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/endPosition> <http://www.w3.org/2000/01/rdf-schema#label> "Zone-Endposition"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hasCategory
+<https://twin4energy.example.org/ns/t4e/hasCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/hasCategory> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid29 .
+_:genid29 <http://www.w3.org/2002/07/owl#unionOf> _:genid31 .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/hasCategory> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2004/02/skos/core#Concept> .
+<http://www.w3.org/2004/02/skos/core#Concept> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/hasCategory> <http://www.w3.org/2000/01/rdf-schema#label> "fachliche Kategorie"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hasComponentType
+<https://twin4energy.example.org/ns/t4e/hasComponentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/hasComponentType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+<https://twin4energy.example.org/ns/t4e/hasComponentType> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/hasComponentType> <http://www.w3.org/2000/01/rdf-schema#label> "Komponententyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hasFanType
+<https://twin4energy.example.org/ns/t4e/hasFanType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/hasFanType> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://twin4energy.example.org/ns/t4e/hasComponentType> .
+<https://twin4energy.example.org/ns/t4e/hasFanType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Fan> .
+<https://twin4energy.example.org/ns/t4e/hasFanType> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/hasFanType> <http://www.w3.org/2000/01/rdf-schema#label> "Ventilatortyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hasMember
+<https://twin4energy.example.org/ns/t4e/hasMember> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/hasMember> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+<https://twin4energy.example.org/ns/t4e/hasMember> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+<https://twin4energy.example.org/ns/t4e/hasMember> <http://www.w3.org/2000/01/rdf-schema#label> "hat Mitglied"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hasPart
+<https://twin4energy.example.org/ns/t4e/hasPart> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/hasPart> <http://www.w3.org/2002/07/owl#inverseOf> <https://twin4energy.example.org/ns/t4e/partOf> .
+<https://twin4energy.example.org/ns/t4e/hasPart> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/hasPart> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/hasPart> <http://www.w3.org/2000/01/rdf-schema#label> "hat Bestandteil"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/impellerDiameter
+<https://twin4energy.example.org/ns/t4e/impellerDiameter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/impellerDiameter> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/impellerDiameter> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/impellerDiameter> <http://www.w3.org/2000/01/rdf-schema#label> "Laufraddurchmesser"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/length
+<https://twin4energy.example.org/ns/t4e/length> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/length> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/length> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/length> <http://www.w3.org/2000/01/rdf-schema#label> "Länge"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/locatedIn
+<https://twin4energy.example.org/ns/t4e/locatedIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/locatedIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/locatedIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/locatedIn> <http://www.w3.org/2000/01/rdf-schema#label> "befindet sich in"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/longitudinalPosition
+<https://twin4energy.example.org/ns/t4e/longitudinalPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/longitudinalPosition> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/longitudinalPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/longitudinalPosition> <http://www.w3.org/2000/01/rdf-schema#label> "Längsposition"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Roadway> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue> <http://www.w3.org/2000/01/rdf-schema#label> "Leuchtdichtekoeffizient q0 mit Einheit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/motorEfficiency
+<https://twin4energy.example.org/ns/t4e/motorEfficiency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/motorEfficiency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/motorEfficiency> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/motorEfficiency> <http://www.w3.org/2000/01/rdf-schema#label> "Motorwirkungsgrad"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/motorPower
+<https://twin4energy.example.org/ns/t4e/motorPower> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/motorPower> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/motorPower> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/motorPower> <http://www.w3.org/2000/01/rdf-schema#label> "Motorleistung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/outletVelocity
+<https://twin4energy.example.org/ns/t4e/outletVelocity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/outletVelocity> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/outletVelocity> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/outletVelocity> <http://www.w3.org/2000/01/rdf-schema#label> "Ausblasgeschwindigkeit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/partOf
+<https://twin4energy.example.org/ns/t4e/partOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/partOf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#TransitiveProperty> .
+<https://twin4energy.example.org/ns/t4e/partOf> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/partOf> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/partOf> <http://www.w3.org/2000/01/rdf-schema#label> "Teil von"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/pavementMaterial
+<https://twin4energy.example.org/ns/t4e/pavementMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/pavementMaterial> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Roadway> .
+<https://twin4energy.example.org/ns/t4e/pavementMaterial> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/pavementMaterial> <http://www.w3.org/2000/01/rdf-schema#label> "Belagsmaterial"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/peakPower
+<https://twin4energy.example.org/ns/t4e/peakPower> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/peakPower> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/PvPlant> .
+<https://twin4energy.example.org/ns/t4e/peakPower> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/peakPower> <http://www.w3.org/2000/01/rdf-schema#label> "PV-Spitzenleistung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ratedPower
+<https://twin4energy.example.org/ns/t4e/ratedPower> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/ratedPower> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid32 .
+_:genid32 <http://www.w3.org/2002/07/owl#unionOf> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid34 .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid33 .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/ratedPower> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/ratedPower> <http://www.w3.org/2000/01/rdf-schema#label> "Nennleistung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/rotationalSpeed
+<https://twin4energy.example.org/ns/t4e/rotationalSpeed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/rotationalSpeed> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/rotationalSpeed> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/rotationalSpeed> <http://www.w3.org/2000/01/rdf-schema#label> "Drehzahl"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/serves
+<https://twin4energy.example.org/ns/t4e/serves> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/serves> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+<https://twin4energy.example.org/ns/t4e/serves> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/SpatialElement> .
+<https://twin4energy.example.org/ns/t4e/serves> <http://www.w3.org/2000/01/rdf-schema#label> "versorgt räumlich"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/speedLimit
+<https://twin4energy.example.org/ns/t4e/speedLimit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/speedLimit> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tube> .
+<https://twin4energy.example.org/ns/t4e/speedLimit> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/speedLimit> <http://www.w3.org/2000/01/rdf-schema#label> "Höchstgeschwindigkeit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/startPosition
+<https://twin4energy.example.org/ns/t4e/startPosition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/startPosition> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid36 .
+_:genid36 <http://www.w3.org/2002/07/owl#unionOf> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/Zone> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/Roadway> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/startPosition> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/startPosition> <http://www.w3.org/2000/01/rdf-schema#label> "Anfangsposition"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/stationingReference
+<https://twin4energy.example.org/ns/t4e/stationingReference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/stationingReference> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/stationingReference> <http://www.w3.org/2000/01/rdf-schema#range> <https://twin4energy.example.org/ns/t4e/Tube> .
+<https://twin4energy.example.org/ns/t4e/stationingReference> <http://www.w3.org/2000/01/rdf-schema#label> "Bezugsröhre der Stationierung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/suppliesEnergyTo
+<https://twin4energy.example.org/ns/t4e/suppliesEnergyTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/suppliesEnergyTo> <http://www.w3.org/2000/01/rdf-schema#domain> _:genid39 .
+_:genid39 <http://www.w3.org/2002/07/owl#unionOf> _:genid42 .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid40 .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/suppliesEnergyTo> <http://www.w3.org/2000/01/rdf-schema#range> _:genid43 .
+_:genid43 <http://www.w3.org/2002/07/owl#unionOf> _:genid46 .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid45 .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid44 .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/suppliesEnergyTo> <http://www.w3.org/2000/01/rdf-schema#label> "versorgt mit Energie"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/tiltAngle
+<https://twin4energy.example.org/ns/t4e/tiltAngle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/tiltAngle> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/PvPlant> .
+<https://twin4energy.example.org/ns/t4e/tiltAngle> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/tiltAngle> <http://www.w3.org/2000/01/rdf-schema#label> "Neigung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ventilationMode
+<https://twin4energy.example.org/ns/t4e/ventilationMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/ventilationMode> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+<https://twin4energy.example.org/ns/t4e/ventilationMode> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/ventilationMode> <http://www.w3.org/2000/01/rdf-schema#label> "Lüftungsprinzip"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/volumeFlowRate
+<https://twin4energy.example.org/ns/t4e/volumeFlowRate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/volumeFlowRate> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/volumeFlowRate> <http://www.w3.org/2000/01/rdf-schema#range> <http://qudt.org/schema/qudt/QuantityValue> .
+<https://twin4energy.example.org/ns/t4e/volumeFlowRate> <http://www.w3.org/2000/01/rdf-schema#label> "Volumenstrom"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/zoneType
+<https://twin4energy.example.org/ns/t4e/zoneType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://twin4energy.example.org/ns/t4e/zoneType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Zone> .
+<https://twin4energy.example.org/ns/t4e/zoneType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/zoneType> <http://www.w3.org/2000/01/rdf-schema#label> "Zonentyp"@de .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# https://twin4energy.example.org/ns/t4e/code
+<https://twin4energy.example.org/ns/t4e/code> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/code> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/code> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/code> <http://www.w3.org/2000/01/rdf-schema#label> "Kurzkennung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/direction
+<https://twin4energy.example.org/ns/t4e/direction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/direction> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tube> .
+<https://twin4energy.example.org/ns/t4e/direction> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/direction> <http://www.w3.org/2000/01/rdf-schema#label> "Fahrtrichtung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/fanCount
+<https://twin4energy.example.org/ns/t4e/fanCount> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/fanCount> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/EquipmentGroup> .
+<https://twin4energy.example.org/ns/t4e/fanCount> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://twin4energy.example.org/ns/t4e/fanCount> <http://www.w3.org/2000/01/rdf-schema#label> "Ventilatoranzahl"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/hazardClass
+<https://twin4energy.example.org/ns/t4e/hazardClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/hazardClass> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tunnel> .
+<https://twin4energy.example.org/ns/t4e/hazardClass> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/hazardClass> <http://www.w3.org/2000/01/rdf-schema#label> "Gefährdungsklasse"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/kilometerReference
+<https://twin4energy.example.org/ns/t4e/kilometerReference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/kilometerReference> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Portal> .
+<https://twin4energy.example.org/ns/t4e/kilometerReference> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/kilometerReference> <http://www.w3.org/2000/01/rdf-schema#label> "Kilometerreferenz"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/laneCount
+<https://twin4energy.example.org/ns/t4e/laneCount> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/laneCount> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tube> .
+<https://twin4energy.example.org/ns/t4e/laneCount> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<https://twin4energy.example.org/ns/t4e/laneCount> <http://www.w3.org/2000/01/rdf-schema#label> "Spurzahl"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/luminanceCoefficient
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Roadway> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> <http://www.w3.org/2000/01/rdf-schema#comment> "Bestandswert; Einheit vor Migration verifizieren. Für neue Daten luminanceCoefficientValue verwenden."@de .
+<https://twin4energy.example.org/ns/t4e/luminanceCoefficient> <http://www.w3.org/2000/01/rdf-schema#label> "Leuchtdichtekoeffizient q0"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/performanceRatio
+<https://twin4energy.example.org/ns/t4e/performanceRatio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/performanceRatio> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/ComponentType> .
+<https://twin4energy.example.org/ns/t4e/performanceRatio> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
+<https://twin4energy.example.org/ns/t4e/performanceRatio> <http://www.w3.org/2000/01/rdf-schema#label> "Performance Ratio"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/roadType
+<https://twin4energy.example.org/ns/t4e/roadType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/roadType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tunnel> .
+<https://twin4energy.example.org/ns/t4e/roadType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/roadType> <http://www.w3.org/2000/01/rdf-schema#label> "Straßentyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/trafficType
+<https://twin4energy.example.org/ns/t4e/trafficType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://twin4energy.example.org/ns/t4e/trafficType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://twin4energy.example.org/ns/t4e/Tunnel> .
+<https://twin4energy.example.org/ns/t4e/trafficType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<https://twin4energy.example.org/ns/t4e/trafficType> <http://www.w3.org/2000/01/rdf-schema#label> "Verkehrsart"@de .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://qudt.org/schema/qudt/QuantityValue
+# 
+# http://www.w3.org/2004/02/skos/core#Concept
+# 
+# http://www.w3.org/2004/02/skos/core#ConceptScheme
+<http://www.w3.org/2004/02/skos/core#ConceptScheme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
+# https://schema.org/Person
+# 
+# https://twin4energy.example.org/ns/t4e/ComponentType
+<https://twin4energy.example.org/ns/t4e/ComponentType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/ComponentType> <http://www.w3.org/2000/01/rdf-schema#label> "ComponentType"@en .
+<https://twin4energy.example.org/ns/t4e/ComponentType> <http://www.w3.org/2000/01/rdf-schema#label> "Komponententyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/EnergyMeter
+<https://twin4energy.example.org/ns/t4e/EnergyMeter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/EnergyMeter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+<https://twin4energy.example.org/ns/t4e/EnergyMeter> <http://www.w3.org/2000/01/rdf-schema#label> "Energiezähler"@de .
+<https://twin4energy.example.org/ns/t4e/EnergyMeter> <http://www.w3.org/2000/01/rdf-schema#label> "EnergyMeter"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/EquipmentGroup
+<https://twin4energy.example.org/ns/t4e/EquipmentGroup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/EquipmentGroup> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/EquipmentGroup> <http://www.w3.org/2000/01/rdf-schema#label> "EquipmentGroup"@en .
+<https://twin4energy.example.org/ns/t4e/EquipmentGroup> <http://www.w3.org/2000/01/rdf-schema#label> "Komponentengruppe"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Fan
+<https://twin4energy.example.org/ns/t4e/Fan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Fan> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+<https://twin4energy.example.org/ns/t4e/Fan> <http://www.w3.org/2000/01/rdf-schema#label> "Fan"@en .
+<https://twin4energy.example.org/ns/t4e/Fan> <http://www.w3.org/2000/01/rdf-schema#label> "Ventilator"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Luminaire
+<https://twin4energy.example.org/ns/t4e/Luminaire> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Luminaire> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TechnicalComponent> .
+<https://twin4energy.example.org/ns/t4e/Luminaire> <http://www.w3.org/2000/01/rdf-schema#label> "Leuchte"@de .
+<https://twin4energy.example.org/ns/t4e/Luminaire> <http://www.w3.org/2000/01/rdf-schema#label> "Luminaire"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/Portal
+<https://twin4energy.example.org/ns/t4e/Portal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Portal> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/Portal> <http://www.w3.org/2000/01/rdf-schema#label> "Portal"@de .
+<https://twin4energy.example.org/ns/t4e/Portal> <http://www.w3.org/2000/01/rdf-schema#label> "Portal"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/PvPlant
+<https://twin4energy.example.org/ns/t4e/PvPlant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/PvPlant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TechnicalSystem> .
+<https://twin4energy.example.org/ns/t4e/PvPlant> <http://www.w3.org/2000/01/rdf-schema#label> "PV-Anlage"@de .
+<https://twin4energy.example.org/ns/t4e/PvPlant> <http://www.w3.org/2000/01/rdf-schema#label> "PvPlant"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/Roadway
+<https://twin4energy.example.org/ns/t4e/Roadway> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Roadway> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/Roadway> <http://www.w3.org/2000/01/rdf-schema#label> "Fahrbahn"@de .
+<https://twin4energy.example.org/ns/t4e/Roadway> <http://www.w3.org/2000/01/rdf-schema#label> "Roadway"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/SpatialElement
+<https://twin4energy.example.org/ns/t4e/SpatialElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/SpatialElement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/SpatialElement> <http://www.w3.org/2000/01/rdf-schema#label> "Räumlicher Bereich"@de .
+<https://twin4energy.example.org/ns/t4e/SpatialElement> <http://www.w3.org/2000/01/rdf-schema#label> "SpatialElement"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/TechnicalComponent
+<https://twin4energy.example.org/ns/t4e/TechnicalComponent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/TechnicalComponent> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/TechnicalComponent> <http://www.w3.org/2000/01/rdf-schema#label> "TechnicalComponent"@en .
+<https://twin4energy.example.org/ns/t4e/TechnicalComponent> <http://www.w3.org/2000/01/rdf-schema#label> "Technische Komponente"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/TechnicalSystem
+<https://twin4energy.example.org/ns/t4e/TechnicalSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/TechnicalSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/TechnicalSystem> <http://www.w3.org/2000/01/rdf-schema#label> "TechnicalSystem"@en .
+<https://twin4energy.example.org/ns/t4e/TechnicalSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Technisches System"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Tube
+<https://twin4energy.example.org/ns/t4e/Tube> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Tube> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/SpatialElement> .
+<https://twin4energy.example.org/ns/t4e/Tube> <http://www.w3.org/2000/01/rdf-schema#label> "Tube"@en .
+<https://twin4energy.example.org/ns/t4e/Tube> <http://www.w3.org/2000/01/rdf-schema#label> "Tunnelröhre"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Tunnel
+<https://twin4energy.example.org/ns/t4e/Tunnel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Tunnel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/TunnelObject> .
+<https://twin4energy.example.org/ns/t4e/Tunnel> <http://www.w3.org/2000/01/rdf-schema#label> "Tunnel"@de .
+<https://twin4energy.example.org/ns/t4e/Tunnel> <http://www.w3.org/2000/01/rdf-schema#label> "Tunnel"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/TunnelObject
+<https://twin4energy.example.org/ns/t4e/TunnelObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/TunnelObject> <http://www.w3.org/2000/01/rdf-schema#label> "TunnelObject"@en .
+<https://twin4energy.example.org/ns/t4e/TunnelObject> <http://www.w3.org/2000/01/rdf-schema#label> "Tunnelobjekt"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Zone
+<https://twin4energy.example.org/ns/t4e/Zone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://twin4energy.example.org/ns/t4e/Zone> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://twin4energy.example.org/ns/t4e/SpatialElement> .
+<https://twin4energy.example.org/ns/t4e/Zone> <http://www.w3.org/2000/01/rdf-schema#label> "Räumliche Zone"@de .
+<https://twin4energy.example.org/ns/t4e/Zone> <http://www.w3.org/2000/01/rdf-schema#label> "Zone"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://twin4energy.example.org/ns/t4e/Asphalt
+<https://twin4energy.example.org/ns/t4e/Asphalt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Asphalt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Asphalt> <http://www.w3.org/2000/01/rdf-schema#label> "Asphalt"@de .
+<https://twin4energy.example.org/ns/t4e/Asphalt> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/PavementMaterial> .
+<https://twin4energy.example.org/ns/t4e/Asphalt> <http://www.w3.org/2004/02/skos/core#prefLabel> "Asphalt"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Auxiliary
+<https://twin4energy.example.org/ns/t4e/Auxiliary> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Auxiliary> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Auxiliary> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/Auxiliary> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hilfsbauwerk"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/AxialFan
+<https://twin4energy.example.org/ns/t4e/AxialFan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/AxialFan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/AxialFan> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/AxialFan> <http://www.w3.org/2004/02/skos/core#prefLabel> "Axialventilator"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/BatteryStorage
+<https://twin4energy.example.org/ns/t4e/BatteryStorage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/BatteryStorage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/BatteryStorage> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/BatteryStorage> <http://www.w3.org/2004/02/skos/core#prefLabel> "Batteriespeicher"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Cavity
+<https://twin4energy.example.org/ns/t4e/Cavity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Cavity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Cavity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/Cavity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kaverne"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ComponentCategory
+<https://twin4energy.example.org/ns/t4e/ComponentCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/ComponentCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/ComponentCategory> <http://www.w3.org/2004/02/skos/core#prefLabel> "ComponentCategory"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/Concrete
+<https://twin4energy.example.org/ns/t4e/Concrete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Concrete> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Concrete> <http://www.w3.org/2000/01/rdf-schema#label> "Beton"@de .
+<https://twin4energy.example.org/ns/t4e/Concrete> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/PavementMaterial> .
+<https://twin4energy.example.org/ns/t4e/Concrete> <http://www.w3.org/2004/02/skos/core#prefLabel> "Beton"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ControlStation
+<https://twin4energy.example.org/ns/t4e/ControlStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/ControlStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/ControlStation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/ControlStation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leitstation"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ControlSystem
+<https://twin4energy.example.org/ns/t4e/ControlSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/ControlSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/ControlSystem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/ControlSystem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leittechnik"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Controller
+<https://twin4energy.example.org/ns/t4e/Controller> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Controller> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Controller> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/Controller> <http://www.w3.org/2004/02/skos/core#prefLabel> "Steuergerät"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/EmergencyExit
+<https://twin4energy.example.org/ns/t4e/EmergencyExit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/EmergencyExit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/EmergencyExit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/EmergencyExit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Notausgang"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/EmergencyTelephone
+<https://twin4energy.example.org/ns/t4e/EmergencyTelephone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/EmergencyTelephone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/EmergencyTelephone> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/EmergencyTelephone> <http://www.w3.org/2004/02/skos/core#prefLabel> "Notruftelefon"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/EnergyMeterType
+<https://twin4energy.example.org/ns/t4e/EnergyMeterType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/EnergyMeterType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/EnergyMeterType> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/EnergyMeterType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Zählertyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/EnergySupplySystem
+<https://twin4energy.example.org/ns/t4e/EnergySupplySystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/EnergySupplySystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/EnergySupplySystem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/EnergySupplySystem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Energieversorgung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/FanType
+<https://twin4energy.example.org/ns/t4e/FanType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/FanType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/FanType> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/FanType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ventilatortyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/FireDetector
+<https://twin4energy.example.org/ns/t4e/FireDetector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/FireDetector> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/FireDetector> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/FireDetector> <http://www.w3.org/2004/02/skos/core#prefLabel> "Brandmelder"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/InteriorZone
+<https://twin4energy.example.org/ns/t4e/InteriorZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/InteriorZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/InteriorZone> <http://www.w3.org/2000/01/rdf-schema#label> "Innestrecke"@de .
+<https://twin4energy.example.org/ns/t4e/InteriorZone> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> .
+<https://twin4energy.example.org/ns/t4e/InteriorZone> <http://www.w3.org/2004/02/skos/core#prefLabel> "Innestrecke"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Inverter
+<https://twin4energy.example.org/ns/t4e/Inverter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Inverter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Inverter> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/Inverter> <http://www.w3.org/2004/02/skos/core#prefLabel> "Wechselrichter"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/JetFan
+<https://twin4energy.example.org/ns/t4e/JetFan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/JetFan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/JetFan> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/JetFan> <http://www.w3.org/2004/02/skos/core#prefLabel> "Strahlventilator"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/LightingController
+<https://twin4energy.example.org/ns/t4e/LightingController> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/LightingController> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/LightingController> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/LightingController> <http://www.w3.org/2004/02/skos/core#prefLabel> "Beleuchtungssteuergerät"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/LightingGroup
+<https://twin4energy.example.org/ns/t4e/LightingGroup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/LightingGroup> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/LightingGroup> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/LightingGroup> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leuchtengruppe"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/LightingSystem
+<https://twin4energy.example.org/ns/t4e/LightingSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/LightingSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/LightingSystem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/LightingSystem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Beleuchtung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Longitudinal
+<https://twin4energy.example.org/ns/t4e/Longitudinal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Longitudinal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Longitudinal> <http://www.w3.org/2000/01/rdf-schema#label> "Längslüftung"@de .
+<https://twin4energy.example.org/ns/t4e/Longitudinal> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> .
+<https://twin4energy.example.org/ns/t4e/Longitudinal> <http://www.w3.org/2004/02/skos/core#prefLabel> "Längslüftung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/LuminaireType
+<https://twin4energy.example.org/ns/t4e/LuminaireType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/LuminaireType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/LuminaireType> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/LuminaireType> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leuchtentyp"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Outside
+<https://twin4energy.example.org/ns/t4e/Outside> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Outside> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Outside> <http://www.w3.org/2000/01/rdf-schema#label> "außen"@de .
+<https://twin4energy.example.org/ns/t4e/Outside> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> .
+<https://twin4energy.example.org/ns/t4e/Outside> <http://www.w3.org/2004/02/skos/core#prefLabel> "außen"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/PavementMaterial
+<https://twin4energy.example.org/ns/t4e/PavementMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/PavementMaterial> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/PavementMaterial> <http://www.w3.org/2004/02/skos/core#prefLabel> "PavementMaterial"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/PavementSection
+<https://twin4energy.example.org/ns/t4e/PavementSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/PavementSection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/PavementSection> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/PavementSection> <http://www.w3.org/2004/02/skos/core#prefLabel> "Belagsabschnitt"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Photovoltaic
+<https://twin4energy.example.org/ns/t4e/Photovoltaic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Photovoltaic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Photovoltaic> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/Photovoltaic> <http://www.w3.org/2004/02/skos/core#prefLabel> "Photovoltaik"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/PowerStation
+<https://twin4energy.example.org/ns/t4e/PowerStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/PowerStation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/PowerStation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/PowerStation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Energieversorgungsstation"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/SafetyElement
+<https://twin4energy.example.org/ns/t4e/SafetyElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SafetyElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/SafetyElement> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/SafetyElement> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sicherheitselement"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/SafetySystem
+<https://twin4energy.example.org/ns/t4e/SafetySystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SafetySystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/SafetySystem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/SafetySystem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sicherheit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/SemiTransversal
+<https://twin4energy.example.org/ns/t4e/SemiTransversal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SemiTransversal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/SemiTransversal> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> .
+<https://twin4energy.example.org/ns/t4e/SemiTransversal> <http://www.w3.org/2004/02/skos/core#prefLabel> "Halbquerlüftung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Shaft
+<https://twin4energy.example.org/ns/t4e/Shaft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Shaft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Shaft> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SpatialCategory> .
+<https://twin4energy.example.org/ns/t4e/Shaft> <http://www.w3.org/2004/02/skos/core#prefLabel> "Schacht"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/SpatialCategory
+<https://twin4energy.example.org/ns/t4e/SpatialCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SpatialCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/SpatialCategory> <http://www.w3.org/2004/02/skos/core#prefLabel> "SpatialCategory"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/SupplyUnit
+<https://twin4energy.example.org/ns/t4e/SupplyUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SupplyUnit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/SupplyUnit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/SupplyUnit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Versorgungseinheit"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Switchgear
+<https://twin4energy.example.org/ns/t4e/Switchgear> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Switchgear> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Switchgear> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/Switchgear> <http://www.w3.org/2004/02/skos/core#prefLabel> "Schaltanlage"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/SystemCategory
+<https://twin4energy.example.org/ns/t4e/SystemCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/SystemCategory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/SystemCategory> <http://www.w3.org/2004/02/skos/core#prefLabel> "SystemCategory"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/ThresholdZone
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> <http://www.w3.org/2000/01/rdf-schema#label> "Einsichtsstrecke"@de .
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ZoneType> .
+<https://twin4energy.example.org/ns/t4e/ThresholdZone> <http://www.w3.org/2004/02/skos/core#prefLabel> "Einsichtsstrecke"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Transformer
+<https://twin4energy.example.org/ns/t4e/Transformer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Transformer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Transformer> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/Transformer> <http://www.w3.org/2004/02/skos/core#prefLabel> "Transformator"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/Transversal
+<https://twin4energy.example.org/ns/t4e/Transversal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/Transversal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/Transversal> <http://www.w3.org/2000/01/rdf-schema#label> "Querlüftung"@de .
+<https://twin4energy.example.org/ns/t4e/Transversal> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/VentilationMode> .
+<https://twin4energy.example.org/ns/t4e/Transversal> <http://www.w3.org/2004/02/skos/core#prefLabel> "Querlüftung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/VentilationDamper
+<https://twin4energy.example.org/ns/t4e/VentilationDamper> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/VentilationDamper> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/VentilationDamper> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/ComponentCategory> .
+<https://twin4energy.example.org/ns/t4e/VentilationDamper> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lüftungsklappe"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/VentilationMode
+<https://twin4energy.example.org/ns/t4e/VentilationMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/VentilationMode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/VentilationMode> <http://www.w3.org/2004/02/skos/core#prefLabel> "VentilationMode"@en .
+# 
+# https://twin4energy.example.org/ns/t4e/VentilationSystem
+<https://twin4energy.example.org/ns/t4e/VentilationSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/VentilationSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://twin4energy.example.org/ns/t4e/VentilationSystem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://twin4energy.example.org/ns/t4e/SystemCategory> .
+<https://twin4energy.example.org/ns/t4e/VentilationSystem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lüftung"@de .
+# 
+# https://twin4energy.example.org/ns/t4e/ZoneType
+<https://twin4energy.example.org/ns/t4e/ZoneType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://twin4energy.example.org/ns/t4e/ZoneType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://twin4energy.example.org/ns/t4e/ZoneType> <http://www.w3.org/2004/02/skos/core#prefLabel> "ZoneType"@en .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

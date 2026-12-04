@@ -1,0 +1,2130 @@
+{
+  "_comment" : "Created with OWL2VOWL (version 1.1.0), http://vowl.visualdataweb.org",
+  "header" : {
+    "languages" : [ "de", "en", "undefined" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://qudt.org/schema/qudt", "https://twin4energy.example.org/ns/t4e", "http://www.w3.org/2000/01/rdf-schema", "https://schema.org", "http://www.w3.org/2001/XMLSchema", "http://www.w3.org/2004/02/skos/core" ],
+    "prefixList" : {
+      "t4e" : "https://twin4energy.example.org/ns/t4e/",
+      "owl" : "http://www.w3.org/2002/07/owl#",
+      "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "vann" : "http://purl.org/vocab/vann/",
+      "skos" : "http://www.w3.org/2004/02/skos/core#",
+      "xsd" : "http://www.w3.org/2001/XMLSchema#",
+      "qudt" : "http://qudt.org/schema/qudt/",
+      "dc" : "http://purl.org/dc/terms/",
+      "xml" : "http://www.w3.org/XML/1998/namespace",
+      "schema" : "https://schema.org/",
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#"
+    },
+    "title" : {
+      "de" : "TWIN4Energy-Tunnelontologie",
+      "en" : "TWIN4Energy Tunnel Ontology"
+    },
+    "iri" : "https://twin4energy.example.org/ns/t4e/tunnel",
+    "version" : "1.0.0",
+    "author" : [ "_:genid2147484041" ],
+    "labels" : {
+      "de" : "TWIN4Energy-Tunnelontologie",
+      "en" : "TWIN4Energy Tunnel Ontology"
+    },
+    "comments" : {
+      "de" : "Die Ontologie beschreibt Straßentunnel, ihre bauliche Gliederung und ihre betriebstechnischen Anlagen als Grundlage für das Energiemanagement.",
+      "en" : "The ontology describes road tunnels, their physical layout, and their operational systems to support energy management."
+    },
+    "other" : {
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by/4.0/",
+        "type" : "iri"
+      } ],
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "_:genid2147484041",
+        "type" : "label"
+      } ],
+      "contributor" : [ {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "_:genid2147484042",
+        "type" : "label"
+      }, {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "_:genid2147484043",
+        "type" : "label"
+      }, {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "_:genid2147484044",
+        "type" : "label"
+      }, {
+        "identifier" : "contributor",
+        "language" : "undefined",
+        "value" : "_:genid2147484045",
+        "type" : "label"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2026-12-04",
+        "type" : "label"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "t4e",
+        "type" : "label"
+      } ],
+      "language" : [ {
+        "identifier" : "language",
+        "language" : "undefined",
+        "value" : "http://id.loc.gov/vocabulary/iso639-1/en",
+        "type" : "iri"
+      }, {
+        "identifier" : "language",
+        "language" : "undefined",
+        "value" : "http://id.loc.gov/vocabulary/iso639-1/de",
+        "type" : "iri"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "1.0.0",
+        "type" : "label"
+      } ],
+      "source" : [ {
+        "identifier" : "source",
+        "language" : "undefined",
+        "value" : "https://github.com/RUB-Informatik-im-Bauwesen/twin4energy",
+        "type" : "label"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "TWIN4Energy Tunnel Ontology",
+        "type" : "label"
+      }, {
+        "identifier" : "title",
+        "language" : "de",
+        "value" : "TWIN4Energy-Tunnelontologie",
+        "type" : "label"
+      } ]
+    }
+  },
+  "namespace" : [ ],
+  "class" : [ {
+    "id" : "4",
+    "type" : "owl:Class"
+  }, {
+    "id" : "10",
+    "type" : "owl:Class"
+  }, {
+    "id" : "11",
+    "type" : "owl:Class"
+  }, {
+    "id" : "21",
+    "type" : "owl:Class"
+  }, {
+    "id" : "32",
+    "type" : "owl:Class"
+  }, {
+    "id" : "40",
+    "type" : "owl:Class"
+  }, {
+    "id" : "49",
+    "type" : "owl:Class"
+  }, {
+    "id" : "31",
+    "type" : "owl:Class"
+  }, {
+    "id" : "42",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "59",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "9",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "39",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "67",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "68",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "35",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "37",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "70",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "29",
+    "type" : "owl:Class"
+  }, {
+    "id" : "71",
+    "type" : "owl:Class"
+  }, {
+    "id" : "62",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "19",
+    "type" : "owl:Class"
+  }, {
+    "id" : "57",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "3",
+    "type" : "owl:Class"
+  }, {
+    "id" : "13",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "74",
+    "type" : "owl:unionOf"
+  }, {
+    "id" : "23",
+    "type" : "owl:Class"
+  }, {
+    "id" : "34",
+    "type" : "owl:Class"
+  }, {
+    "id" : "6",
+    "type" : "owl:Class"
+  }, {
+    "id" : "1",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
+    "id" : "27",
+    "type" : "owl:Class"
+  }, {
+    "id" : "16",
+    "type" : "owl:Class"
+  } ],
+  "classAttribute" : [ {
+    "iri" : "http://www.w3.org/2004/02/skos/core#Concept",
+    "baseIri" : "http://www.w3.org/2004/02/skos/core",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/2004/02/skos/core",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "An idea or notion; a unit of thought.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "Concept",
+      "en" : "Concept"
+    },
+    "individuals" : [ {
+      "iri" : "https://twin4energy.example.org/ns/t4e/LightingController",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Beleuchtungssteuergerät",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "LightingController"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/ControlSystem",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Leittechnik",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "ControlSystem"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SafetyElement",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Sicherheitselement",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SafetyElement"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Switchgear",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Schaltanlage",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Switchgear"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/AxialFan",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Axialventilator",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "AxialFan"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SupplyUnit",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Versorgungseinheit",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SupplyUnit"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/VentilationDamper",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Lüftungsklappe",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "VentilationDamper"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Photovoltaic",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Photovoltaik",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Photovoltaic"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/LightingSystem",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Beleuchtung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "LightingSystem"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Auxiliary",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Hilfsbauwerk",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Auxiliary"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/LuminaireType",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Leuchtentyp",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "LuminaireType"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Longitudinal",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/VentilationMode",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Längslüftung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Längslüftung",
+        "IRI-based" : "Longitudinal"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/LightingGroup",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Leuchtengruppe",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "LightingGroup"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Transformer",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Transformator",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Transformer"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/PavementSection",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Belagsabschnitt",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "PavementSection"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/VentilationSystem",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Lüftung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "VentilationSystem"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Cavity",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Kaverne",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Cavity"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/FireDetector",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Brandmelder",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FireDetector"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/BatteryStorage",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Batteriespeicher",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "BatteryStorage"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Shaft",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Schacht",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Shaft"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Asphalt",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/PavementMaterial",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Asphalt",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Asphalt",
+        "IRI-based" : "Asphalt"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SemiTransversal",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/VentilationMode",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Halbquerlüftung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SemiTransversal"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/PowerStation",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Energieversorgungsstation",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "PowerStation"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/FanType",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Ventilatortyp",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "FanType"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Inverter",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Wechselrichter",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Inverter"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/JetFan",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Strahlventilator",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "JetFan"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/InteriorZone",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ZoneType",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Innestrecke",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Innestrecke",
+        "IRI-based" : "InteriorZone"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/EmergencyTelephone",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Notruftelefon",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "EmergencyTelephone"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/EnergySupplySystem",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Energieversorgung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "EnergySupplySystem"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/EmergencyExit",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Notausgang",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "EmergencyExit"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Concrete",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/PavementMaterial",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Beton",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Beton",
+        "IRI-based" : "Concrete"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SafetySystem",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Sicherheit",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SafetySystem"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Transversal",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/VentilationMode",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Querlüftung",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Querlüftung",
+        "IRI-based" : "Transversal"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/ControlStation",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Leitstation",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "ControlStation"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/EnergyMeterType",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Zählertyp",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "EnergyMeterType"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Controller",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Steuergerät",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "Controller"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/Outside",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ZoneType",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "außen",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "außen",
+        "IRI-based" : "Outside"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/ThresholdZone",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "inScheme" : [ {
+          "identifier" : "inScheme",
+          "language" : "undefined",
+          "value" : "https://twin4energy.example.org/ns/t4e/ZoneType",
+          "type" : "iri"
+        } ],
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "de",
+          "value" : "Einsichtsstrecke",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "de" : "Einsichtsstrecke",
+        "IRI-based" : "ThresholdZone"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "4"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/EquipmentGroup",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Komponentengruppe",
+      "IRI-based" : "EquipmentGroup",
+      "en" : "EquipmentGroup"
+    },
+    "attributes" : [ "external" ],
+    "id" : "10",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Roadway",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Fahrbahn",
+      "IRI-based" : "Roadway",
+      "en" : "Roadway"
+    },
+    "attributes" : [ "external" ],
+    "id" : "11",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Fan",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Ventilator",
+      "IRI-based" : "Fan",
+      "en" : "Fan"
+    },
+    "attributes" : [ "external" ],
+    "id" : "21",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "http://www.w3.org/2004/02/skos/core#ConceptScheme",
+    "baseIri" : "http://www.w3.org/2004/02/skos/core",
+    "instances" : 0,
+    "annotations" : {
+      "isDefinedBy" : [ {
+        "identifier" : "isDefinedBy",
+        "language" : "undefined",
+        "value" : "http://www.w3.org/2004/02/skos/core",
+        "type" : "iri"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "A set of concepts, optionally including statements about semantic relationships between those concepts.",
+        "type" : "label"
+      } ],
+      "example" : [ {
+        "identifier" : "example",
+        "language" : "en",
+        "value" : "Thesauri, classification schemes, subject heading lists, taxonomies, 'folksonomies', and other types of controlled vocabulary are all examples of concept schemes. Concept schemes are also embedded in glossaries and terminologies.",
+        "type" : "label"
+      } ],
+      "scopeNote" : [ {
+        "identifier" : "scopeNote",
+        "language" : "en",
+        "value" : "A concept scheme may be defined to include concepts from different sources.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ConceptScheme",
+      "en" : "Concept Scheme"
+    },
+    "individuals" : [ {
+      "iri" : "https://twin4energy.example.org/ns/t4e/ComponentCategory",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "ComponentCategory",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "ComponentCategory"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SpatialCategory",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "SpatialCategory",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SpatialCategory"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/VentilationMode",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "VentilationMode",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "VentilationMode"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/PavementMaterial",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "PavementMaterial",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "PavementMaterial"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/SystemCategory",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "SystemCategory",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "SystemCategory"
+      }
+    }, {
+      "iri" : "https://twin4energy.example.org/ns/t4e/ZoneType",
+      "baseIri" : "https://twin4energy.example.org/ns/t4e",
+      "annotations" : {
+        "prefLabel" : [ {
+          "identifier" : "prefLabel",
+          "language" : "en",
+          "value" : "ZoneType",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "ZoneType"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "32"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/SpatialElement",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Räumlicher Bereich",
+      "IRI-based" : "SpatialElement",
+      "en" : "SpatialElement"
+    },
+    "subClasses" : [ "3", "31" ],
+    "attributes" : [ "external" ],
+    "id" : "40",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/PvPlant",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "PV-Anlage",
+      "IRI-based" : "PvPlant",
+      "en" : "PvPlant"
+    },
+    "attributes" : [ "external" ],
+    "id" : "49",
+    "superClasses" : [ "23" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Tube",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Tunnelröhre",
+      "IRI-based" : "Tube",
+      "en" : "Tube"
+    },
+    "attributes" : [ "external" ],
+    "id" : "31",
+    "superClasses" : [ "40" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "42",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "59",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "9",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "instances" : 0,
+    "union" : [ "3", "11" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "39"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "67",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "68",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "35",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "decimal"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "70",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Portal",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Portal",
+      "IRI-based" : "Portal",
+      "en" : "Portal"
+    },
+    "attributes" : [ "external" ],
+    "id" : "29",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://schema.org/Person",
+    "baseIri" : "https://schema.org",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Person"
+    },
+    "attributes" : [ "external" ],
+    "id" : "71"
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "62",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/EnergyMeter",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Energiezähler",
+      "IRI-based" : "EnergyMeter",
+      "en" : "EnergyMeter"
+    },
+    "attributes" : [ "external" ],
+    "id" : "19",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "57",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Zone",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Räumliche Zone",
+      "IRI-based" : "Zone",
+      "en" : "Zone"
+    },
+    "attributes" : [ "external" ],
+    "id" : "3",
+    "superClasses" : [ "40" ]
+  }, {
+    "instances" : 0,
+    "union" : [ "10", "16", "23" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "13"
+  }, {
+    "instances" : 0,
+    "union" : [ "6", "1" ],
+    "attributes" : [ "anonymous", "union" ],
+    "id" : "74"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/TechnicalSystem",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Technisches System",
+      "IRI-based" : "TechnicalSystem",
+      "en" : "TechnicalSystem"
+    },
+    "subClasses" : [ "49" ],
+    "attributes" : [ "external" ],
+    "id" : "23",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Tunnel",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Tunnel",
+      "IRI-based" : "Tunnel",
+      "en" : "Tunnel"
+    },
+    "attributes" : [ "external" ],
+    "id" : "34",
+    "superClasses" : [ "1" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/ComponentType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Komponententyp",
+      "IRI-based" : "ComponentType",
+      "en" : "ComponentType"
+    },
+    "attributes" : [ "external" ],
+    "id" : "6"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/TunnelObject",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Tunnelobjekt",
+      "IRI-based" : "TunnelObject",
+      "en" : "TunnelObject"
+    },
+    "subClasses" : [ "40", "34", "10", "11", "16", "23", "29" ],
+    "attributes" : [ "external" ],
+    "id" : "1"
+  }, {
+    "iri" : "http://qudt.org/schema/qudt/QuantityValue",
+    "baseIri" : "http://qudt.org/schema/qudt",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "QuantityValue"
+    },
+    "attributes" : [ "external" ],
+    "id" : "7"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/Luminaire",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Leuchte",
+      "IRI-based" : "Luminaire",
+      "en" : "Luminaire"
+    },
+    "attributes" : [ "external" ],
+    "id" : "27",
+    "superClasses" : [ "16" ]
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/TechnicalComponent",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "instances" : 0,
+    "label" : {
+      "de" : "Technische Komponente",
+      "IRI-based" : "TechnicalComponent",
+      "en" : "TechnicalComponent"
+    },
+    "subClasses" : [ "27", "21", "19" ],
+    "attributes" : [ "external" ],
+    "id" : "16",
+    "superClasses" : [ "1" ]
+  } ],
+  "property" : [ {
+    "id" : "0",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "2",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "5",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "8",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "12",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "14",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "15",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "18",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "20",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "22",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "24",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "25",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "26",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "28",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "30",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "33",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "36",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "38",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "41",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "43",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "44",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "47",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "48",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "50",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "51",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "52",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "54",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "55",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "56",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "58",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "60",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "61",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "63",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "64",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "65",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "66",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "69",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "72",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "73",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "75",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "76",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "77",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "78",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "17",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "79",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "80",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "81",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "82",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "83",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "84",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "85",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "86",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "87",
+    "type" : "owl:objectProperty"
+  } ],
+  "propertyAttribute" : [ {
+    "iri" : "https://twin4energy.example.org/ns/t4e/locatedIn",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "1",
+    "label" : {
+      "de" : "befindet sich in",
+      "IRI-based" : "locatedIn"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object" ],
+    "id" : "0"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/zoneType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "4",
+    "label" : {
+      "de" : "Zonentyp",
+      "IRI-based" : "zoneType"
+    },
+    "domain" : "3",
+    "attributes" : [ "external", "object" ],
+    "id" : "2"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/outletVelocity",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Ausblasgeschwindigkeit",
+      "IRI-based" : "outletVelocity"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "5"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/performanceRatio",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "9",
+    "label" : {
+      "de" : "Performance Ratio",
+      "IRI-based" : "performanceRatio"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "8"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/suppliesEnergyTo",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "13",
+    "label" : {
+      "de" : "versorgt mit Energie",
+      "IRI-based" : "suppliesEnergyTo"
+    },
+    "domain" : "13",
+    "attributes" : [ "external", "object" ],
+    "id" : "12"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/controls",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "13",
+    "label" : {
+      "de" : "steuert",
+      "IRI-based" : "controls"
+    },
+    "domain" : "13",
+    "attributes" : [ "external", "object" ],
+    "id" : "14"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hasComponentType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "6",
+    "label" : {
+      "de" : "Komponententyp",
+      "IRI-based" : "hasComponentType"
+    },
+    "domain" : "16",
+    "subproperty" : [ "17" ],
+    "attributes" : [ "external", "object" ],
+    "id" : "15"
+  }, {
+    "range" : "16",
+    "domain" : "19",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "18"
+  }, {
+    "range" : "16",
+    "domain" : "21",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "20"
+  }, {
+    "range" : "1",
+    "domain" : "23",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "22"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/length",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Länge",
+      "IRI-based" : "length"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object" ],
+    "id" : "24"
+  }, {
+    "range" : "1",
+    "domain" : "16",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "25"
+  }, {
+    "range" : "16",
+    "domain" : "27",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "26"
+  }, {
+    "range" : "1",
+    "domain" : "29",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "28"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/speedLimit",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Höchstgeschwindigkeit",
+      "IRI-based" : "speedLimit"
+    },
+    "domain" : "31",
+    "attributes" : [ "external", "object" ],
+    "id" : "30"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hazardClass",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "35",
+    "label" : {
+      "de" : "Gefährdungsklasse",
+      "IRI-based" : "hazardClass"
+    },
+    "domain" : "34",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "33"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/luminanceCoefficient",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "37",
+    "label" : {
+      "de" : "Leuchtdichtekoeffizient q0",
+      "IRI-based" : "luminanceCoefficient"
+    },
+    "domain" : "11",
+    "comment" : {
+      "de" : "Bestandswert; Einheit vor Migration verifizieren. Für neue Daten luminanceCoefficientValue verwenden."
+    },
+    "attributes" : [ "external", "datatype" ],
+    "id" : "36"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/startPosition",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Anfangsposition",
+      "IRI-based" : "startPosition"
+    },
+    "domain" : "39",
+    "attributes" : [ "external", "object" ],
+    "id" : "38"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/laneCount",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "42",
+    "label" : {
+      "de" : "Spurzahl",
+      "IRI-based" : "laneCount"
+    },
+    "domain" : "31",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "41"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/serves",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "40",
+    "label" : {
+      "de" : "versorgt räumlich",
+      "IRI-based" : "serves"
+    },
+    "domain" : "23",
+    "attributes" : [ "external", "object" ],
+    "id" : "43"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/luminanceCoefficientValue",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Leuchtdichtekoeffizient q0 mit Einheit",
+      "IRI-based" : "luminanceCoefficientValue"
+    },
+    "domain" : "11",
+    "attributes" : [ "external", "object" ],
+    "id" : "44"
+  }, {
+    "range" : "1",
+    "domain" : "10",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "45"
+  }, {
+    "range" : "1",
+    "domain" : "34",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "46"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/ventilationMode",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "4",
+    "label" : {
+      "de" : "Lüftungsprinzip",
+      "IRI-based" : "ventilationMode"
+    },
+    "domain" : "23",
+    "attributes" : [ "external", "object" ],
+    "id" : "47"
+  }, {
+    "range" : "1",
+    "domain" : "11",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "48"
+  }, {
+    "range" : "40",
+    "domain" : "31",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "50"
+  }, {
+    "range" : "40",
+    "domain" : "3",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "51"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/partOf",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "1",
+    "label" : {
+      "de" : "Teil von",
+      "IRI-based" : "partOf"
+    },
+    "domain" : "1",
+    "attributes" : [ "transitive", "external", "object" ],
+    "id" : "52"
+  }, {
+    "range" : "1",
+    "domain" : "40",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "53"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/tiltAngle",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Neigung",
+      "IRI-based" : "tiltAngle"
+    },
+    "domain" : "49",
+    "attributes" : [ "external", "object" ],
+    "id" : "54"
+  }, {
+    "range" : "23",
+    "domain" : "49",
+    "attributes" : [ "anonymous", "object" ],
+    "id" : "55"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/trafficType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "57",
+    "label" : {
+      "de" : "Verkehrsart",
+      "IRI-based" : "trafficType"
+    },
+    "domain" : "34",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "56"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/belongsToSystem",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "23",
+    "label" : {
+      "de" : "gehört zu System",
+      "IRI-based" : "belongsToSystem"
+    },
+    "domain" : "13",
+    "attributes" : [ "external", "object" ],
+    "id" : "58"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/azimuth",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Azimut",
+      "IRI-based" : "azimuth"
+    },
+    "domain" : "49",
+    "attributes" : [ "external", "object" ],
+    "id" : "60"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/kilometerReference",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "62",
+    "label" : {
+      "de" : "Kilometerreferenz",
+      "IRI-based" : "kilometerReference"
+    },
+    "domain" : "29",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "61"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/endPosition",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Zone-Endposition",
+      "IRI-based" : "endPosition"
+    },
+    "domain" : "39",
+    "attributes" : [ "external", "object" ],
+    "id" : "63"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/peakPower",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "PV-Spitzenleistung",
+      "IRI-based" : "peakPower"
+    },
+    "domain" : "49",
+    "attributes" : [ "external", "object" ],
+    "id" : "64"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/stationingReference",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "31",
+    "label" : {
+      "de" : "Bezugsröhre der Stationierung",
+      "IRI-based" : "stationingReference"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object" ],
+    "id" : "65"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/fanCount",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "67",
+    "label" : {
+      "de" : "Ventilatoranzahl",
+      "IRI-based" : "fanCount"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "66"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/roadType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "70",
+    "label" : {
+      "de" : "Straßentyp",
+      "IRI-based" : "roadType"
+    },
+    "domain" : "34",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "69"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hasPart",
+    "inverse" : "52",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "1",
+    "label" : {
+      "de" : "hat Bestandteil",
+      "IRI-based" : "hasPart"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object" ],
+    "id" : "72"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/impellerDiameter",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Laufraddurchmesser",
+      "IRI-based" : "impellerDiameter"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "73"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/connectedTo",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "13",
+    "label" : {
+      "de" : "verbunden mit",
+      "IRI-based" : "connectedTo"
+    },
+    "domain" : "13",
+    "attributes" : [ "external", "object", "symmetric" ],
+    "id" : "75"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/motorEfficiency",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Motorwirkungsgrad",
+      "IRI-based" : "motorEfficiency"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "76"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/annualSunshineDuration",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Jährliche Sonnenscheindauer",
+      "IRI-based" : "annualSunshineDuration"
+    },
+    "domain" : "29",
+    "comment" : {
+      "de" : "Bezugsjahr und Herkunft am Ergebniswert dokumentieren."
+    },
+    "attributes" : [ "external", "object" ],
+    "id" : "77"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/rotationalSpeed",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Drehzahl",
+      "IRI-based" : "rotationalSpeed"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "78"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hasFanType",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "6",
+    "label" : {
+      "de" : "Ventilatortyp",
+      "IRI-based" : "hasFanType"
+    },
+    "superproperty" : [ "15" ],
+    "domain" : "21",
+    "attributes" : [ "external", "object" ],
+    "id" : "17"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/longitudinalPosition",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Längsposition",
+      "IRI-based" : "longitudinalPosition"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "object" ],
+    "id" : "79"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/direction",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "68",
+    "label" : {
+      "de" : "Fahrtrichtung",
+      "IRI-based" : "direction"
+    },
+    "domain" : "31",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "80"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/ratedPower",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Nennleistung",
+      "IRI-based" : "ratedPower"
+    },
+    "domain" : "13",
+    "attributes" : [ "external", "object" ],
+    "id" : "81"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/volumeFlowRate",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Volumenstrom",
+      "IRI-based" : "volumeFlowRate"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "82"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/motorPower",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "7",
+    "label" : {
+      "de" : "Motorleistung",
+      "IRI-based" : "motorPower"
+    },
+    "domain" : "6",
+    "attributes" : [ "external", "object" ],
+    "id" : "83"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/pavementMaterial",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "4",
+    "label" : {
+      "de" : "Belagsmaterial",
+      "IRI-based" : "pavementMaterial"
+    },
+    "domain" : "11",
+    "attributes" : [ "external", "object" ],
+    "id" : "84"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hasMember",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "16",
+    "label" : {
+      "de" : "hat Mitglied",
+      "IRI-based" : "hasMember"
+    },
+    "domain" : "10",
+    "attributes" : [ "external", "object" ],
+    "id" : "85"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/code",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "59",
+    "label" : {
+      "de" : "Kurzkennung",
+      "IRI-based" : "code"
+    },
+    "domain" : "1",
+    "attributes" : [ "external", "datatype" ],
+    "id" : "86"
+  }, {
+    "iri" : "https://twin4energy.example.org/ns/t4e/hasCategory",
+    "baseIri" : "https://twin4energy.example.org/ns/t4e",
+    "range" : "4",
+    "label" : {
+      "de" : "fachliche Kategorie",
+      "IRI-based" : "hasCategory"
+    },
+    "domain" : "74",
+    "attributes" : [ "external", "object" ],
+    "id" : "87"
+  } ]
+}
